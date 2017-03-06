@@ -1,0 +1,3 @@
+Currently [v0.8](https://github.com/hyperledger/iroha/projects/3) is being worked on and will be released *soon*. [v1.0 ](https://github.com/hyperledger/iroha/projects/2) is the next planned release and is being aimed at being released before the end of March.
+
+The main difference between v0.8 and v1.0 is in data processing. v0.8 uses [protobufs](https://github.com/google/protobuf) and stores data locally into a [leveldb](http://leveldb.org/) database. v1.0 will switch from protobufs to [flatbuffers](https://github.com/google/flatbuffers) and store data locally into [ametsuchi](https://github.com/hyperledger/iroha-ametsuchi).
