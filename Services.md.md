@@ -1,1 +1,1 @@
-* [Izanami](services/Izanami.md)
+* [Izanami](https://github.com/hyperledger/iroha/wiki/Izanami)
