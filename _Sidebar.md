@@ -1,3 +1,3 @@
-- [Home](Home.md)
+- [Home](https://github.com/hyperledger/iroha/wiki)
 - [Services](Services.md)
- - [Izanami](Services/Izanami.md)
+ - [Izanami](https://github.com/hyperledger/iroha/wiki/Izanami)
