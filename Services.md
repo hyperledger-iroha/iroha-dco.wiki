@@ -1,2 +1,2 @@
-* [Torii](Torii.md)
-* [Izanami](Izanami.md)
+* [Torii](Torii)
+* [Izanami](Izanami)
