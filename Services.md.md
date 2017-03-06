@@ -1,1 +1,1 @@
-* [Izanami](Izanami.md)
+* [Izanami](services/Izanami.md)
