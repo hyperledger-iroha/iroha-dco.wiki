@@ -3,4 +3,5 @@
  - [Sumeragi](Sumeragi.md)
  - [Hijiri](Hijiri.md)
 - [Services](Services.md)
- - [Izanami](https://github.com/hyperledger/iroha/wiki/Izanami)
+ - [Torii](Torii.md)
+ - [Izanami](Izanami.md)
