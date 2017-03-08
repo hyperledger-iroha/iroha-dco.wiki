@@ -5,27 +5,28 @@ I think Iroha should have permission function.
 Domain is like Unix user group
 ```
 ┏━━━━━━━━━━━━━━━━━ Iroha ━━━━━━━━━━━━━━━━━━┓
-┃              # Root                      ┃
-┃┏━━ default ━┓┏━━ Domain1 ━┓┏━━ Domain2 ━┓┃
+┃                 # Root                   ┃
+┃┏━━ default ━┓┏━ MyDomain ━┓┏ NaoDomain ━┓┃
 ┃┃   o user   ┃┃   # root   ┃┃   # root   ┃┃
-┃┃   o user   ┃┃   o user   ┃┃   o user   ┃┃
-┃┃ ┏ Asset1 ┓ ┃┃ ┏ Asset1 ┓ ┃┃ ┏ Asset1 ┓ ┃┃
+┃┃   o user   ┃┃   o mizuki ┃┃   o nao    ┃┃
+┃┃ ┏ Asset1 ┓ ┃┃ ┏ MzCoin ┓ ┃┃ ┏ NaCoin ┓ ┃┃
 ┃┃ ┃  value ┃ ┃┃ ┃  value ┃ ┃┃ ┃  value ┃ ┃┃
 ┃┃ ┗━━━━━━━━┛ ┃┃ ┗━━━━━━━━┛ ┃┃ ┗━━━━━━━━┛ ┃┃
-┃┗━━━━━━━━━━━━┛┗━━━━━━━━━━━━━━━━━━━━━━━━━━┛┃
+┃┗━━━━━━━━━━━━┛┗━━━━━━━━━━━━┛┗━━━━━━━━━━━━┛┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
-Iroha has more than one Iroha-root.
+Iroha contains more than one Iroha-root.
 Iroha-root has all permission for iroha-ledger (Peer management, Account management, Domain management)
+Only Iroha-root can create new domain firstly.  
+User created by Iroha-root will be in default domain basically.
 
-Only Iroha-root can create new domain firstly.
-domain has more than one domain-root.
-domain-root has all permission for own domain (Account that in own domain management, Asset management)
-basically, user cannot access other domain.
-
-Only Iroha-root can create new user firstly.
-User created belongs default domain.
-
+domain contains more than one domain-root.  
+domain-root has all permission for own domain (Account that in own domain management, Asset management)  
+basically, user cannot access other domain.  
+  
+Only Iroha-root can create new user firstly.  
+User created belongs default domain.  
+  
 ## Action(Iroha root)
 - Add/Remove user
 - Add/Remove domain
