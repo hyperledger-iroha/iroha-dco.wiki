@@ -17,6 +17,23 @@ Leader outputs this to the validating nodes:
 
 ```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100), Batch(Transfer<Asset>(A, B, 110)), Update<Asset>("Ishikawa"))```
 
+```java
+class SpecialTransfer{
+  void invoke(Api::Transaction tx) {
+    Api::Transaction outputTx = new API::Transaction();
+    outputTx.sender = tx.sender;
+    outputTx.receiver = tx.receiver;
+
+    Date d = new Date();
+    if (d.day == "Thursday") {
+        outputTx.value = tx.value + tx.value*0.1;
+    }
+
+    return outputTx;
+  }
+}
+```
+
 ```ChaincodeBatch<[Function_Name](Input), ?>```
 
 ```ChaincodeBatch<Input, Output>```
