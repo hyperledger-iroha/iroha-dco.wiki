@@ -11,5 +11,5 @@
 - [Services](Services)
  - [Torii](Torii)
  - [Izanami](Izanami)
-- [Proposals](Proposals)
+- Proposals
  - [Chaincode](Chaincode)
