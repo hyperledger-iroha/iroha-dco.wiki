@@ -4,16 +4,16 @@ I think Iroha should have permission function.
 ## Domain
 Domain is like Unix user group
 ```
-┌---------------- Iroha -------------------┐
-|              o Root                      |
-|┌-- default -┐┌-- Domain1 -┐┌-- Domain2 -┐|
-||   o user   ||   o root   ||   o root   ||
-||   o user   ||   o user   ||   o user   ||
-|| ┌ Asset1 ┐ || ┌ Asset1 ┐ || ┌ Asset1 ┐ ||
-|| |        | || |        | || |        | ||
-|| └--------┘ || └--------┘ || └--------┘ ||
-|└------------┘└------------┘└------------┘|
-└------------------------------------------┘
+┏━━━━━━━━━━━━━━━━━ Iroha ━━━━━━━━━━━━━━━━━━┓
+┃              # Root                      ┃
+┃┏━━ default ━┓┏━━ Domain1 ━┓┏━━ Domain2 ━┓┃
+┃┃   o user   ┃┃   # root   ┃┃   # root   ┃┃
+┃┃   o user   ┃┃   o user   ┃┃   o user   ┃┃
+┃┃ ┏ Asset1 ┓ ┃┃ ┏ Asset1 ┓ ┃┃ ┏ Asset1 ┓ ┃┃
+┃┃ ┃  value ┃ ┃┃ ┃  value ┃ ┃┃ ┃  value ┃ ┃┃
+┃┃ ┗━━━━━━━━┛ ┃┃ ┗━━━━━━━━┛ ┃┃ ┗━━━━━━━━┛ ┃┃
+┃┗━━━━━━━━━━━━┛┗━━━━━━━━━━━━━━━━━━━━━━━━━━┛┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 Iroha has more than one Iroha-root.
 Iroha-root has all permission for iroha-ledger (Peer management, Account management, Domain management)
