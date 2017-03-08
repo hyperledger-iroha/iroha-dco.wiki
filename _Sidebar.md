@@ -13,3 +13,4 @@
  - [Izanami](Izanami)
 - Proposals
  - [Chaincode](Chaincode)
+ - [Permissions](Permissions)
