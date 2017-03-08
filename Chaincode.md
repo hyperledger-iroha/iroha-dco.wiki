@@ -17,7 +17,7 @@ ChaincodeBatch( ... )
 
 Leader outputs this to the validating nodes:
 
-```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100), Batch(Transfer<Asset>(A, B, 110)), Update<Asset>("Ishikawa"))```
+```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100), Transfer<Asset>(A, B, 110))```
 
 ```java
 class SpecialTransfer{
