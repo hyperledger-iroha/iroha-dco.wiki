@@ -10,7 +10,10 @@ Leader receives this:
 
 SpecialTransfer:
 ChaincodeBatch( ... )
+
 ```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100))```
+
+Leader outputs this to the validating nodes:
 
 ```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100), Batch(Transfer<Asset>(A, B, 110)), Update<Asset>("Ishikawa"))```
 
