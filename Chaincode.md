@@ -2,7 +2,9 @@ Data that are stored in Iroha consist of two types:
  1. Objects
  2. Functions
 
-Function:
+Functions can be predefined as part of the core transaction types, or can be custom defined using chaincode.
+
+An example of a core transaction type as a function is:
 
 ```Transfer<Asset>(A, B)```
 
