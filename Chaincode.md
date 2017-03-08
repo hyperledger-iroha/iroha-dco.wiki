@@ -2,6 +2,23 @@ Data that are stored in Iroha consist of two types:
  1. Objects
  2. Functions
 
+Function:
+
+```Transfer<Asset>(A, B)```
+
+Leader receives this:
+
+SpecialTransfer:
+ChaincodeBatch( ... )
+```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100))```
+
+```ChaincodeBatch(SpecialTransfer<Asset>(A, B, 100), Batch(Transfer<Asset>(A, B, 110)), Update<Asset>("Ishikawa"))```
+
+```ChaincodeBatch<[Function_Name](Input), ?>```
+
+```ChaincodeBatch<Input, Output>```
+```ChaincodeBatch<Input, Batch<Output>>```
+
 Stored functions are referred to as **chaincode** and can be set by users with the proper permissions.
 
 ```
