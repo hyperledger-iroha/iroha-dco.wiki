@@ -6,7 +6,7 @@ Functions can be predefined as part of the core transaction types, or can be cus
 
 An example of a core transaction type as a function is:
 
-```Transfer<Asset>(A, B)```
+```Transfer<Asset>(A, B, 100)```
 
 Leader receives this:
 
