@@ -21,14 +21,15 @@ Leader outputs this to the validating nodes:
 
 ```java
 class SpecialTransfer{
-  void invoke(Api::Transaction tx) {
-    Api::Transaction outputTx = new API::Transaction();
+  void invoke(Transaction tx) {
+    Transaction outputTx = new Transaction();
+
     outputTx.sender = tx.sender;
     outputTx.receiver = tx.receiver;
 
     Date d = new Date();
     if (d.day == "Thursday") {
-        outputTx.value = tx.value + tx.value*0.1;
+        outputTx.value = tx.asset.value + tx.asset.value*0.1;
     }
 
     return outputTx;
