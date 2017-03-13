@@ -44,3 +44,13 @@
      * multisignature change permission
 
      
+
+ - **domain**
+ 	- name
+ 	- *applicable commands*
+ 	   * add
+ 	   * changeName
+ 	   * remove
+ 	   * mutlsignature add
+ 	   * multsignature changeName
+ 	   * multisignature remove
