@@ -23,3 +23,12 @@ Objects:
   - text or data blob
   - *applicable commands*
      * store
+
+ - **peer**
+  - IP
+  - public key
+  - trust score
+  - *applicable commands*
+     * add
+     * remove
+     * change permission
