@@ -18,3 +18,8 @@ Objects:
    - add
    - transfer
    - remove
+
+ - message/blob
+  - text or data blob
+  - *applicable commands*
+   - store
