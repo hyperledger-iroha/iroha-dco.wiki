@@ -8,6 +8,9 @@ Objects:
      * add
      * transfer
      * remove (should only work on currency held in the account being applied on, e.g., the creator of the transaction or one of the signatories in the case of a multisignature transaction
+     * multisignature add
+     * multisignature transfer
+     * multisignature remove
      * issue/revoke add permissions
      * issue/revoke remove permissions
      * issue/revoke transfer permissions
@@ -18,11 +21,15 @@ Objects:
      * add
      * transfer
      * remove
+     * multisignature add
+     * multisignature transfer
+     * multisignature remove
 
  - **message/blob**
   - text or data blob
   - *applicable commands*
      * store
+     * multisignature store
 
  - **peer**
   - IP
@@ -32,3 +39,8 @@ Objects:
      * add
      * remove
      * change permission
+     * multisignature add
+     * multisignature remove
+     * multisignature change permission
+
+     
