@@ -7,10 +7,10 @@
  - [rest](rest)
 - [Consensus](Consensus)
  - [Sumeragi](Sumeragi)
- - [Hijiri](Hijiri)
 - [Services](Services)
  - [Crypto](Crypto)
  - [Hijiri](Hijiri)
+ - [Torii](Torii)
 - [Transaction](Transaction)
  - [use case templates](useCaseTemplates)
 - Proposals
