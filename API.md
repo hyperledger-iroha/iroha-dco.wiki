@@ -19,7 +19,7 @@ Objects:
      * transfer
      * remove
 
- - message/blob
+ - **message/blob**
   - text or data blob
   - *applicable commands*
      * store
