@@ -1,6 +1,7 @@
-#Objects:
+# Objects:
 
  - **Currency**
+  - name
   - value
   - domain
   - owner/issuer (maybe multiple, via multisignature)
@@ -43,8 +44,6 @@
      * multisignature remove
      * multisignature change permission
 
-     
-
  - **domain**
  	- name
  	- *applicable commands*
@@ -54,3 +53,12 @@
  	   * mutlsignature add
  	   * multsignature changeName
  	   * multisignature remove
+
+- **chaincode**
+	- name
+	- .class (for java, stored as blob?)
+ 	- *applicable commands*
+ 		* add
+ 		* update
+ 		* remove
+ 		* execute (given some object?)
