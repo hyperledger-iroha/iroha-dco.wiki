@@ -11,6 +11,7 @@
  - [Crypto](Crypto)
  - [Hijiri](Hijiri)
  - [Torii](Torii)
+ - [Izanami](Izanami)
 - [Transaction](Transaction)
  - [use case templates](useCaseTemplates)
 - Proposals
