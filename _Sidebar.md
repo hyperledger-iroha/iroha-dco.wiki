@@ -18,3 +18,4 @@
   - [Chaincode](Chaincode)
   - [Permissions](Permissions)
   - [API](API)
+  - [Data model](Data-Model)
