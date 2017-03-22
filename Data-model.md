@@ -25,8 +25,8 @@ Properties -- are just an array of key-value pairs, where key is `string` and va
 
 ```
 prop: {
-  amount: 100,
-  precision: 39
+  "amount": 100,
+  "precision": 39
 }
 ```
 
