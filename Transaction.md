@@ -25,11 +25,11 @@
    | ⑨ スメラギ sends tx. to peer via grpc (flatbuffer, consensus_event)
    |
 ┌--V----------┐
-|  |  Peers   |  Peer
-|┌-V---------┐|
-|| stateless || ⑥ スメラギ performs stateless validation (check tx. format and signature(s))
+|  |  Peers   | (10) Peer receives tx., performs validation, then signs it. 
+|┌-V---------┐|      Sends to other peers until consensus is obtained.
+|| stateless || 
 |├-V---------┤|
-|| stateful  || ⑦ スメラギ performs stateful validation (checks that 
-|└-|---------┘|    the world state is valid after tx. application)
+|| stateful  || 
+|└-|---------┘| 
 └--┼----------┘
 ```
