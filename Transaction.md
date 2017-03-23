@@ -17,9 +17,9 @@
 |  | スメラギ   | ⑤ スメラギ receives tx., adds to consensus_event queue
 |┌-V---------┐|
 || stateless || ⑥ スメラギ performs stateless validation (check tx. format and signature(s))
-|├-V---------┤|
+|├-V---------┤| 
 || stateful  || ⑦ スメラギ performs stateful validation (checks that 
-|└-|---------┘|    the world state is valid after tx. application)
+|└-|---------┘|    the world state is valid after tx. application); an order is assigned to the transaction
 └--┼----------┘ ⑧ スメラギ signs consensus event
    |
    | ⑨ スメラギ sends tx. to peer via grpc (flatbuffer, consensus_event)
