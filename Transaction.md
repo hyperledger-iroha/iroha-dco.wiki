@@ -36,9 +36,9 @@
    | (11) Commit order once consensus is obtained.
    |
 ┌--V-----------┐
-|  | Ametsuchi | (10) Peer receives tx., performs validation, then signs it. 
-|┌-V---------┐ |      Sends to other peers until consensus is obtained.
-||    WSV    | | 
+|  | Ametsuchi | (12) Ametsuchi receives the tx. to store and atomically adds 
+|┌-V---------┐ |      it to the database, updates the World State View (WSV), and
+||    WSV    | |      updates the Hash Tree.
 |├-V---------┤ |
 || Hash Tree | | 
 |└-|---------┘ | 
