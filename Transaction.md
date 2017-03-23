@@ -8,8 +8,8 @@
    |　② sent to API server
    V
  +-┼--------------------+
- |     API Server       | ③　API server preliminarily checks validity of tx.
- +-┼--------------------+
+ |     API Server       | ③　API server preliminarily checks validity of tx., prepares it to flatbuffer format if
+ +-┼--------------------+   it is not already.
    |
-   | ③
+   | ④ Send to スメラギ (via grpc.
 ```
