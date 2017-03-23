@@ -32,4 +32,16 @@
 || stateful  || 
 |└-|---------┘| 
 └--┼----------┘
+   |
+   | (11) Commit order once consensus is obtained.
+   |
+┌--V-----------┐
+|  | Ametsuchi | (10) Peer receives tx., performs validation, then signs it. 
+|┌-V---------┐ |      Sends to other peers until consensus is obtained.
+||    WSV    | | 
+|├-V---------┤ |
+|| Hash Tree | | 
+|└-|---------┘ | 
+└--┼-----------┘
+
 ```
