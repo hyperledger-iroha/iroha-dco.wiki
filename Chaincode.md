@@ -55,3 +55,11 @@ Stored functions are referred to as **chaincode** and can be set by users with t
 ┃┗━━━━━━━━━━━━━━┛  MyCalc                                         ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
+
+## How to implement
+
+To enable chaincode, we are considering 2 options:
+
+1. Use LXC to sandbox chaincode execution. We can set permissions on the container to safely execute. The advantages of this is that users can write chaincode in any language they want and the chaincode environment is portable. Disadvantages are performance issues associated with managing the containers, the need to provide SDKs in multiple languages to enable chaincode output, and the need for users to store chaincode output in a specific place.
+
+2. Write our own language that is then converted to C++ and compiled. Advantages are speed of execution and ability to control the output. We can provide a convenient sdk in our sub language to make it easy to develop.
