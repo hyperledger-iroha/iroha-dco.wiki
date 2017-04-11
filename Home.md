@@ -17,7 +17,7 @@ Welcome to the iroha wiki!
 - [Transaction](Transaction)
   - [use case templates](useCaseTemplates)
 - [Networks](Networks)
-  - [Synchorinize Transactions](Synchorize Transactions)
+  - [Synchorinize Transactions](Synchorize-Transactions)
 - Proposals
   - [Chaincode](Chaincode)
   - [Permissions](Permissions)
