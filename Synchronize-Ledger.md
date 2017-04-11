@@ -2,7 +2,7 @@
 Synchronize Transactions is an algorithm that synchronizes Transactions held by peers.
 Keep in sync with other peers using Ametsuchi's merkle tree.
 
-## # Algoritm Summary
+# Algoritm Summary
 ### Rpc service function
 - `checkHash (block_id, hash)`
   - send
