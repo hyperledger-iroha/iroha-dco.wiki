@@ -56,19 +56,19 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
    - Call `downloading`
    - Call `clearCache`
 3. Search where hash to broken
-  - This is a binary search, but it depends on the capacity of the merkle tree's capacity / machine.
-  - Make the same decision of hash by appropriately designating the position of block from Merkle Tree.
-  - If it is correct, check the right side if incorrect to examine the left side of the current position
-  - If it can not be examined further, change the place to 4 as `broken_id`
+   - This is a binary search, but it depends on the capacity of the merkle tree's capacity / machine.
+   - Make the same decision of hash by appropriately designating the position of block from Merkle Tree.
+   - If it is correct, check the right side if incorrect to examine the left side of the current position
+   - If it can not be examined further, change the place to 4 as `broken_id`
 4. Receive transactions data
-  - Acquire the data after `broken_id` from the leader peer.
-  - Throw the request of `fetchStreamTransaction (broken_id)` to the leader peer
-  - Call `downloading`.
-  - If `fetchStreamTransaction` does not respond, go to` 1`
+   - Acquire the data after `broken_id` from the leader peer.
+   - Throw the request of `fetchStreamTransaction (broken_id)` to the leader peer
+   - Call `downloading`.
+   - If `fetchStreamTransaction` does not respond, go to` 1`
 5. Make yourself active.
-  - Terminate if you are already active
-  - Make yourself active
-  - Issue PeerSetActive (myself, true) Transaction to other peers
+   - Terminate if you are already active
+   - Make yourself active
+   - Issue PeerSetActive (myself, true) Transaction to other peers
 
 ### tip
 "Time when`current_` was last updated" is touched when the initial value enters MAX `​​step 4`.
