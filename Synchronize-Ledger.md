@@ -72,4 +72,4 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
 
 ### tip
 "Time when`current_` was last updated" is touched when the initial value enters MAX `​​step 4`.
-`Download` /` donload (index, transaction) `/` downloading` is managed by one class `SynchronizeDownload`
+`Download` / `donload (index, transaction)` / `downloading` is managed by one class `SynchronizeDownload`.
