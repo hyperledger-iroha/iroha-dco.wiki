@@ -5,7 +5,7 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
 ## # Algoritm Summary
 ### Rpc service function
 - `checkHash (block_id, hash)`
-    - send
+- send
         - `block_id`: position of block_id indicated by hash
         - `hash`: hash value
     - return
