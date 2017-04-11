@@ -71,5 +71,5 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
   - Issue PeerSetActive (myself, true) Transaction to other peers
 
 ### tip
-"Time when`current_` was last updated "is touched when the initial value enters MAX `​​step 4`.
+"Time when`current_` was last updated" is touched when the initial value enters MAX `​​step 4`.
 `Download` /` donload (index, transaction) `/` downloading` is managed by one class `SynchronizeDownload`
