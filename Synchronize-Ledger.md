@@ -47,29 +47,29 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
 
 ### main step
 1. Perform identical determination of Root Hash
-  2. Correct: Terminates Synchronize Transactions
-  2. inCorrect: to `step 5`
-1. Make yourself inactive.
-  2. If you are already inactive, go to `step 3`
-  2. Make yourself inactive.
-  2. Issue PeerSetActive (myself, false) Transaction to other peers
-  2. Call `downloading`
-  2. Call `clearCache`
-1. Search where hash to broken
-  1. This is a binary search, but it depends on the capacity of the merkle tree's capacity / machine.
-  2. Make the same decision of hash by appropriately designating the position of block from Merkle Tree.
-  3. If it is correct, check the right side if incorrect to examine the left side of the current position
-  4. If it can not be examined further, change the place to 4 as `broken_id`
-1. Receive transactions data
-  1. Acquire the data after `broken_id` from the leader peer.
-  2. Throw the request of `fetchStreamTransaction (broken_id)` to the leader peer
-  3. Call `downloading`.
-  4. If `fetchStreamTransaction` does not respond, go to` 1`
-1. Make yourself active.
-  1. Terminate if you are already active
-  2. Make yourself active
-  3. Issue PeerSetActive (myself, true) Transaction to other peers
+   * Correct: Terminates Synchronize Transactions
+   * inCorrect: to `step 5`
+2. Make yourself inactive.
+   - If you are already inactive, go to `step 3`
+   - Make yourself inactive.
+   - Issue PeerSetActive (myself, false) Transaction to other peers
+   - Call `downloading`
+   - Call `clearCache`
+3. Search where hash to broken
+  - This is a binary search, but it depends on the capacity of the merkle tree's capacity / machine.
+  - Make the same decision of hash by appropriately designating the position of block from Merkle Tree.
+  - If it is correct, check the right side if incorrect to examine the left side of the current position
+  - If it can not be examined further, change the place to 4 as `broken_id`
+4. Receive transactions data
+  - Acquire the data after `broken_id` from the leader peer.
+  - Throw the request of `fetchStreamTransaction (broken_id)` to the leader peer
+  - Call `downloading`.
+  - If `fetchStreamTransaction` does not respond, go to` 1`
+5. Make yourself active.
+  - Terminate if you are already active
+  - Make yourself active
+  - Issue PeerSetActive (myself, true) Transaction to other peers
 
 ### tip
-"Time when` current_` was last updated "is touched when the initial value enters` MAX`` ​​step 4`.
+"Time when`current_` was last updated "is touched when the initial value enters MAX `​​step 4`.
 `Download` /` donload (index, transaction) `/` downloading` is managed by one class `SynchronizeDownload`
