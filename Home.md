@@ -16,7 +16,7 @@ Welcome to the iroha wiki!
   - [Izanami](Izanami)
 - [Transaction](Transaction)
   - [use case templates](useCaseTemplates)
-- [Networks]
+- [Networks](Networks)
   - [Synchorinize transactions](synchorizeTransactions)
 - Proposals
   - [Chaincode](Chaincode)
