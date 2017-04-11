@@ -5,14 +5,14 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
 ## # Algoritm Summary
 ### Rpc service function
 - `checkHash (block_id, hash)`
- - send
-  - `block_id`: position of block_id indicated by hash
-  - `hash`: hash value
-  - return
-   - `isRoot`: Determine if it is a hash of root
-   - `correct`: The same block_id's hash is equal to hash sent
-   - `incorrect`: The same block_id's hash is different from the sent hash
-   - `notexist`: can not get hash of block_id's position
+  - send
+    - `block_id`: position of block_id indicated by hash
+    - `hash`: hash value
+    - return
+      - `isRoot`: Determine if it is a hash of root
+  - `correct`: The same block_id's hash is equal to hash sent
+  - `incorrect`: The same block_id's hash is different from the sent hash
+  - `notexist`: can not get hash of block_id's position
 - `fetchStreamTransaction (block_id)`
     - send
         - `block_id`: Get transaction after` block_id`.
