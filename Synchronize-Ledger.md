@@ -48,7 +48,7 @@ Keep in sync with other peers using Ametsuchi's merkle tree.
 ### main step
 1. Perform identical determination of Root Hash
   1. Correct: Terminates Synchronize Transactions.
-  12 inCorrect: to `step 5`
+  2. inCorrect: to `step 5`
 2. Make yourself inactive.
   1. If you are already inactive, go to `step 3`
   2. Make yourself inactive.
