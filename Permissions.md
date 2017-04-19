@@ -1,5 +1,5 @@
 # Permission
-I think Iroha should have permission function.
+There are many use cases for handling permissions, so Iroha should have the notion of permissions, similar to unix.
 
 ## Domain
 Domain is like Unix user group
