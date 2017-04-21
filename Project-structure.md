@@ -36,57 +36,21 @@ Infra=┼=================┼===========┼===========
 # File structure
 
 ```
-├── benchmark
-│   └── crypto
-├── config
-├── core
-│   ├── consensus
-│   │   └── connection
-│   ├── crypto
-│   ├── infra
-│   │   ├── config
-│   │   ├── connection
-│   │   ├── crypto
-│   │   ├── protobuf
-│   │   ├── repository
-│   │   │   └── consensus
-│   │   ├── server
-│   │   ├── service
-│   │   └── virtual_machine
-│   │       └── jvm
-│   ├── repository
-│   │   ├── consensus
-│   │   └── domain
-│   │       └── instance
-│   ├── server
-│   ├── service
-│   ├── transaction_builder
-│   │   ├── add
-│   │   ├── helper
-│   │   ├── remove
-│   │   ├── transfer
-│   │   ├── type_signatures
-│   │   │   └── commands
-│   │   └── update
-│   ├── util
-│   ├── validation
-│   └── virtual_machine
-├── docker
-│   ├── build
-│   │   ├── config
-│   │   └── scripts
-│   ├── config-discovery
-│   └── dev
-│       └── scripts
-├── docs
-├── jvm
-├── peer
-├── protos
-├── smart_contract
-│   ├── SampleCurrency
-│   ├── Test
-│   ├── java_tests
-│   └── repository
-├── test
-└── tools
+core/
+  ┣━ config    // config loader
+  ┣━ consensus // sumeragi
+  ┣━ cryptos   // sha3 / ed25519, (RSA?) and so on
+  ┣━ utils     // datetime / random / exception / logger 
+  ┣━ membership_service // view change / add peer
+  ┣━ chaincode // chaoncode machine (parser?, lxc?)
+  ┣━ runtime   // it had be called executor before. What is best name?
+  ┃   ┣━ permission // permission validator
+  ┃   ┗━ command    // operate some commands
+  ┣━ connection // grpc / (HTTP server?) 
+  ┗━ infra     // it contains implements what depend on other library. 
+      ┣━ config // loader with json.
+      ┣━ crypto // sha3 with keccak lib / ed25519 with orlp
+      ┗━ utils  // logger with spdlog
+include/generated // flatbuffers generated file      
+flatbuffers/    // flatbuffers scheme      
 ```
