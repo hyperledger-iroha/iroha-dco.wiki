@@ -14,7 +14,7 @@ rpc_service Sumeragi {
     Verify(ConsensusEvent):Response (streaming: "none");
 }
 ```
-## Tori  
+## Torii
 When client wants to change(add/update/remove), they should send transaction to Torii  
 
 # How to send transaction  
