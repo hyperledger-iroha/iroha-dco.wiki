@@ -28,3 +28,11 @@ When client wants to change(add/update/remove), they should send transaction to 
 
 # How to create hash of transaction
 
+# How to Register Account
+
+# How to Transfer
+
+# How to get the Transaction History
+
+# How to get the User Information (balances, etc...)
+
