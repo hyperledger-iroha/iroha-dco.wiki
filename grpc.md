@@ -24,4 +24,7 @@ When client wants to change(add/update/remove), they should send transaction to 
  
 # How to access iroha's data
 
+# How to add signature
+
+# How to create hash of transaction
 
