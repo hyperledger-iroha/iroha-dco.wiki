@@ -89,30 +89,14 @@ https://github.com/hyperledger/iroha/blob/develop/core/infra/service/flatbuffer_
   
 2. Create Account and AccountAdd
 ```
-    auto account_vec = [&] {
-        flatbuffers::FlatBufferBuilder fbbAccount;
+    auto account = tx_builder::account::CreateAccount(
+      /*const std::string &*/ publicKey,
+      /*const std::string &*/ alias,
+      /*const std::string &*/ prevPubKey,
+      /*const std::vector<std::string> &*/signatories,
+      /*uint16_t*/ useKeys);
 
-        std::unique_ptr<std::vector<flatbuffers::Offset<flatbuffers::String>>> signatories(
-            new std::vector<flatbuffers::Offset<flatbuffers::String>>( {fbbAccount.CreateString("publicKey1")})
-        );
-
-        auto account = iroha::CreateAccountDirect(fbbAccount, publicKey, "alias", signatories.get(), 1);
-        fbbAccount.Finish(account);
-
-        std::unique_ptr<std::vector<uint8_t>> account_vec(
-            new std::vector<uint8_t>()
-        );
-
-        auto buf = fbbAccount.GetBufferPointer();
-
-        account_vec->assign(
-            buf, buf + fbbAccount.GetSize()
-        );
-
-        return account_vec;
-    }();
-
-    auto command = iroha::CreateAccountAddDirect(fbb, account_vec.get());
+    auto command = iroha::CreateAccountAddDirect(fbb, account.data());
 ```
 1. Create transaction and transaction/command_type() = Command_AccountAdd
 3. send a transaction to Torii
@@ -121,30 +105,15 @@ https://github.com/hyperledger/iroha/blob/develop/core/infra/service/flatbuffer_
   
 2. Create Account and AccountAdd
 ```
-    auto account_vec = [&] {
-        flatbuffers::FlatBufferBuilder fbbAccount;
+    auto currency = tx_builder::asset::CreateCurrency(
+      /*const std::string &*/ currencyName,
+      /*const std::string &*/ domainName,
+      /*const std::string &*/ ledgerName,
+      /*const std::string &*/ description,
+      /*const std::string &*/ amount,
+      /*uint8_t*/ precision);
 
-        std::unique_ptr<std::vector<flatbuffers::Offset<flatbuffers::String>>> signatories(
-            new std::vector<flatbuffers::Offset<flatbuffers::String>>( {fbbAccount.CreateString("publicKey1")})
-        );
-
-        auto account = iroha::CreateAccountDirect(fbbAccount, publicKey, "alias", signatories.get(), 1);
-        fbbAccount.Finish(account);
-
-        std::unique_ptr<std::vector<uint8_t>> account_vec(
-            new std::vector<uint8_t>()
-        );
-
-        auto buf = fbbAccount.GetBufferPointer();
-
-        account_vec->assign(
-            buf, buf + fbbAccount.GetSize()
-        );
-
-        return account_vec;
-    }();
-
-    auto command = iroha::CreateAssetTransferDirect(fbb, account_vec.get(), sender, receiver);
+    auto command = iroha::CreateAssetTransferDirect(fbb, currency.data(), sender, receiver);
 ```
 2. Create transaction and transaction/command_type() = Command_AssetTransfer
 3. send a transaction to Torii
