@@ -2,7 +2,7 @@
 
 ```
 ---+------------------------------
-   | * User programable (Provide SDK / default grpc api) 
+   | * User programmable (Provide SDK / default grpc api) 
  +-┼-------------------+
  |     API Layer       | 
  +-┼--------------┼----+
