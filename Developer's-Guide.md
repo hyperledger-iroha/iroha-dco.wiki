@@ -4,9 +4,7 @@
 $ git clone https://github.com/hyperledger/iroha
 $ cd iroha
 $ mkdir build && cd build && cmake .. && make
-
-todo
-
+$ ctest
 ```
 
 ## Codestyle
