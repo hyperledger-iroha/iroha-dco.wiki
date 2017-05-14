@@ -65,3 +65,5 @@ We are working on a design for a microservice architecture using **CQRS** (Comma
 * stateful validation
 * consensus
 * query API
+
+This fits in nicely with the [draft proposal of the overall Hyperledger architecture](https://docs.google.com/document/d/1bdr4MdnpUvv_3jN5DYSNp1ctjKGPH7K_yiMSQYcwBBo/edit#heading=h.xtf7kbpfleft), where services like consensus, chaincode, communication, data storage, etc. are separated into different modular layers.
