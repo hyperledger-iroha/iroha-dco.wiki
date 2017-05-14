@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Developer's Guide](Developer's-Guide)
 - [Project Structure](Project-structure)
+  - [use-cases](use-cases)
 - [Milestone Plan](Milestone-plan)
 - [Front APIs](APIs)
   - [grpc](grpc)
