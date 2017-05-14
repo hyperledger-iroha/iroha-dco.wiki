@@ -4,7 +4,33 @@
 $ git clone https://github.com/hyperledger/iroha
 $ cd iroha
 $ mkdir build && cd build && cmake .. && make
+```
+  
+## Test  
+We use google test. so to test is very simple.
+
+```
 $ ctest
+```
+
+and test code is like  
+```
+#include <gtest/gtest.h>
+
+TEST(FunctionName, behaviorName) {
+  ASSERT_STREQ(retNameF(), "mizuki");
+}
+```
+
+## Deploy
+
+When we deploy, use **docker**
+
+### v0.75
+```
+$ curl -O https://github.com/hyperledger/iroha/releases/tag/v0.75
+$ cd iroha-0.75/docker
+$ ./build.sh
 ```
 
 ## Codestyle
