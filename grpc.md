@@ -83,14 +83,13 @@ https://github.com/hyperledger/iroha/blob/develop/core/infra/service/flatbuffer_
 
 # How to create hash of transaction
 In now, frankness implements
-https://github.com/hyperledger/iroha/blob/feature/tx-builder/core/service/tx_builder.h
 https://github.com/hyperledger/iroha/blob/develop/core/infra/service/flatbuffer_service.cpp#L37
 
 # How to Register Account
   
 2. Create Account and AccountAdd
 ```C++
-    auto account = tx_builder::account::CreateAccount(
+    auto account = flatbuffer_service::account::CreateAccount(
       /*const std::string &*/ publicKey,
       /*const std::string &*/ alias,
       /*const std::string &*/ prevPubKey,
@@ -106,7 +105,7 @@ https://github.com/hyperledger/iroha/blob/develop/core/infra/service/flatbuffer_
   
 2. Create Account and AccountAdd
 ```C++
-    auto currency = tx_builder::asset::CreateCurrency(
+    auto currency = flatbuffer_service::asset::CreateCurrency(
       /*const std::string &*/ currencyName,
       /*const std::string &*/ domainName,
       /*const std::string &*/ ledgerName,
