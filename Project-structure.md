@@ -54,3 +54,14 @@ core/
 include/generated // flatbuffers generated file      
 flatbuffers/    // flatbuffers scheme      
 ```
+
+# Microservice architecture (*from v1.1*)
+
+We are working on a design for a microservice architecture using **CQRS** (Command Query Responsibility Segregation). The intuition is that because the Iroha distributed ledger is a state machine, we can separate asynchronous components into microservices, that can then run independently from each other as atomic units. With respect to Iroha, these components are:
+
+* stateless validation
+* chaincode
+* ordering
+* stateful validation
+* consensus
+* query API
