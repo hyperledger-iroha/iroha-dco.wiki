@@ -44,6 +44,37 @@ For consistent line endings, source file encodings and similar issues, we use [e
 
 These tools help us to not make stupid mistakes and keep our code clean and readable.
 
+## flatbuffer creator example.
+```
+  flatbuffers::FlatBufferBuilder xbb;
+
+  const auto assetBuf = flatbuffer_service::asset::CreateCurrency(
+      "IROHA", "Domain", "Ledger", "Desc", "31415", 4
+  );
+
+  const auto add = ::iroha::CreateAddDirect(xbb, "AccPubKey", &assetBuf);
+
+  std::vector<flatbuffers::Offset<iroha::Signature>> signatures;
+  std::vector<uint8_t> blob = {}; // data 
+  signatures.push_back(
+      iroha::CreateSignatureDirect(xbb, "SIG'S PUBKEY", &blob, 9999)
+  );
+
+  std::vector<uint8_t> hash = {}; // hash data
+  std::vector<uint8_t> data = {}; // extended data 
+
+  const auto stamp = 9999999;
+  const auto attachment = iroha::CreateAttachmentDirect(xbb, "MIME", &data);
+  const auto txoffset = iroha::CreateTransactionDirect(
+      xbb, "TX'S CREATOR", iroha::Command::Add,
+      add.Union(), &signatures, &hash, stamp, attachment);
+  xbb.Finish(txoffset);
+
+  auto txflatbuf = xbb.ReleaseBufferPointer();
+  auto txptr = flatbuffers::GetRoot<Transaction>(txflatbuf.get());
+  
+```
+
 ## Versioning policy
 
 Releases are numbered according to [semantic versioning](http://semver.org/).
