@@ -51,3 +51,10 @@ Releases are numbered according to [semantic versioning](http://semver.org/).
 ## Branch policy
 
 We use [GitHub flow](https://guides.github.com/introduction/flow/) with [squash-and-merge pull requests](https://help.github.com/articles/about-pull-request-merges/#squash-and-merge-your-pull-request-commits).
+
+## Which of the branches is your best / 各ブランチの詳細
+- **release** : 安定板
+- master : 基本
+- develop : 次期バージョン用ブランチ
+- feature/** : 機能追加用ブランチ
+- hotfix/**  : 修正用ブランチ
