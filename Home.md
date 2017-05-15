@@ -1,6 +1,7 @@
 Welcome to the iroha wiki!
 
 - [Home](Home)
+- [How to install](How-to-install)  
 - [Developer's Guide](Developer's-Guide)
 - [Project Structure](Project-structure)
 - [Milestone Plan](Milestone-plan)
