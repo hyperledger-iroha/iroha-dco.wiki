@@ -4,7 +4,7 @@ Basically iroha uses docker. / 基本的にdockerを使います
 
 ## How to install / インストール方法
 There is image contains iroha binary in [DockerHub](https://hub.docker.com/r/hyperledger/iroha-docker/).  
-so you have to only ```docker pull``` 'v'
+so you have to only ```docker pull``` 
 
 ```
 $ docker pull hyperledger/iroha-docker 
