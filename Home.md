@@ -19,6 +19,8 @@ Iroha has 2 version
 ## For developers uses iroha
 - [How to install](How-to-install)  
 - [Milestone Plan](Milestone-plan)
+
+### API Reference
 - [Front APIs](APIs)
   - [grpc](grpc)
   - [rest](rest)
@@ -40,3 +42,6 @@ Iroha has 2 version
   - [Chaincode](Chaincode)
   - [Permissions](Permissions)
   - [API](API)
+
+## Other note
+- [LICENSE](https://github.com/hyperledger/iroha/blob/master/LICENSE)
