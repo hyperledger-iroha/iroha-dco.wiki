@@ -15,7 +15,8 @@ We discuss next architecture in this
 [soramitsu.atlassian.net](https://soramitsu.atlassian.net/wiki/display/IS/Product+requirements)  
 
 # Contribute  
-
+Could you read ? [Developer's Guide](https://github.com/hyperledger/iroha/wiki/Developer's-Guide)
+[CodeStyle](https://github.com/hyperledger/iroha/wiki/Developer's-Guide#codestyle)
 ## Which of the branches is your best / 各ブランチの詳細
 - **release** : 安定板  
 - master : 基本  
