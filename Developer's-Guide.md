@@ -3,7 +3,7 @@
 Iroha uses docker and docker hub, so you have to only ```docker  pull```   
 [DockerHub](https://hub.docker.com/r/hyperledger/iroha-docker)
    
-## Language
+### Language
 What should I know language?     
 - **C++14**  
 almost code is written in C++14, uses STL, template..., not use boost. 
@@ -14,7 +14,7 @@ iroha's datamodel and connection data format is written in flatbuffer scheme
 Could you read it? [flatbuffers_guide_writing_schema](http://google.github.io/flatbuffers/flatbuffers_guide_writing_schema.html)  
   
    
-### Dependencies 
+＃## Dependencies 
 Iroha uses this libraries.
 - **flatbuffers**  
 data format library  [MizukiSonoko/flatbuffers](https://github.com/MizukiSonoko/flatbuffers)
