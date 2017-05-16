@@ -13,12 +13,11 @@ Iroha has 2 version
 - merkle tree  
 - asset, domain, ledger
 
-## Wiki contents 
- 
+# Wiki contents 
 - [Home](Home)
+ 
+## For developers uses iroha
 - [How to install](How-to-install)  
-- [Developer's Guide](Developer's-Guide)
-- [Project Structure](Project-structure)
 - [Milestone Plan](Milestone-plan)
 - [Front APIs](APIs)
   - [grpc](grpc)
@@ -29,11 +28,14 @@ Iroha has 2 version
   - [Crypto](Crypto)
   - [Hijiri](Hijiri)
   - [Torii](Torii)
-  - [Izanami](Izanami)
 - [Transaction](Transaction)
   - [use case templates](useCaseTemplates)
 - [Networks](Networks)
   - [Synchronize Ledger](Synchronize-Ledger)
+  
+## For iroha core developers 
+- [Project Structure](Project-structure)
+- [Developer's Guide](Developer's-Guide)
 - Proposals
   - [Chaincode](Chaincode)
   - [Permissions](Permissions)
