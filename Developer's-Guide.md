@@ -14,7 +14,7 @@ iroha's datamodel and connection data format is written in flatbuffer scheme
 Could you read it? [flatbuffers_guide_writing_schema](http://google.github.io/flatbuffers/flatbuffers_guide_writing_schema.html)  
   
    
-＃## Dependencies 
+### Dependencies 
 Iroha uses this libraries.
 - **flatbuffers**  
 data format library  [MizukiSonoko/flatbuffers](https://github.com/MizukiSonoko/flatbuffers)
@@ -32,7 +32,7 @@ logger library [gabime/spdlog](https://github.com/gabime/spdlog)
 json library [nlohmann/json](https://github.com/nlohmann/json)
 - **thread_pool**  
 thread pool library(forked by maintainer) [Warchant/thread-pool-cpp](https://github.com/Warchant/thread-pool-cpp)
-- **GoogleTest**
+- **GoogleTest**  
 unit test library [google/googletes](https://github.com/google/googletest)
   
 ## Build project
