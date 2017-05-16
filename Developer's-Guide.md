@@ -1,7 +1,10 @@
+
 ## Environment
-Iroha uses docker, so you have to only ```docker  pull``` 
-  
+Iroha uses docker and docker hub, so you have to only ```docker  pull```   
+[DockerHub](https://hub.docker.com/r/hyperledger/iroha-docker)
+   
 ## Language
+What should I know language?     
 - **C++14**  
 almost code is written in C++14, uses STL, template..., not use boost. 
 - **json**  
@@ -29,7 +32,9 @@ logger library [gabime/spdlog](https://github.com/gabime/spdlog)
 json library [nlohmann/json](https://github.com/nlohmann/json)
 - **thread_pool**  
 thread pool library(forked by maintainer) [Warchant/thread-pool-cpp](https://github.com/Warchant/thread-pool-cpp)
-
+- **GoogleTest**
+unit test library [google/googletes](https://github.com/google/googletest)
+  
 ## Build project
 
 ```bash
@@ -48,16 +53,79 @@ $ ctest
 and test code is like  
 ```
 #include <gtest/gtest.h>
-
 TEST(FunctionName, behaviorName) {
   ASSERT_STREQ(retNameF(), "mizuki");
 }
 ```
 
-## Deploy
+## Prepare  
+set config file in $IROHA_HOME/config
+- config.json
+basically iroha's config.
+```
+{
+  "database_path":"/tmp/iroha_ledger",
+  "concurrency": 0,
+  "max_faulty_peers" : 1,
+  "pool_worker_queue_size": 1024,
+  "grpc_port": 50051,
+  "active_start": false,
+  "trusted_hosts": [
+    "172.17.0.2",
+    "172.17.0.3",
+    "172.17.0.4",
+    "172.17.0.5"
+  ],
+  "leader_ip" : "172.17.0.4"
+}
+```
+- sumeragi.json
+In first, iroha accesses the other node in sumeragi.json.   
 
-When we deploy, use **docker**
+```
+{
+  "me":{
+    "ip":"172.17.0.5",
+    "name":"iori",
+    "publicKey":"GXQ/Gc2Ru3NLKiJ2mqC+ApG2sUWuG/jHJ6joAkuRe+s=",
+    "privateKey":"MHOhD2wbk/qZikko08nxvkbrRuWgUN02hi6oy6ASOEGz92DkaNXu3fOsw8plAsrdrFaq02iMKxIKPvRaVXRibQ=="
+  },
+  "group":[
+    {
+      "ip":"172.17.0.2",
+      "name":"mizuki",
+      "publicKey":"jDQTiJ1dnTSdGH+yuOaPPZIepUj1Xt3hYOvLQTME3V0="
+    },
+    {
+      "ip":"172.17.0.3",
+      "name":"toyama",
+      "publicKey":"Ck9+QXOV8Irc4akisnaqyQjXxVWgBLn7oYVmpjzk+uo="
+    },
+    {
+      "ip":"172.17.0.4",
+      "name":"kayano",
+      "publicKey":"+82J26BfmBVWgM25btA1+sRLDrWQch76b17v3tqbQvI="
+    },
+    {
+      "ip":"172.17.0.5",
+      "name":"iori",
+      "publicKey":"GXQ/Gc2Ru3NLKiJ2mqC+ApG2sUWuG/jHJ6joAkuRe+s="
+    }
+  ]
+}
+```   
 
+## Run
+A execution file will be in iroha/build/bin. so  
+```
+./bin/iroha-home
+```
+**You should set config.json and sumeragi.json before.**
+
+### If It happens ```/tmp/ametsuchi/data.mdb already exists.```
+Remove ```/tmp/ametsuchi/data.mdb```
+  
+  
 ### v0.75
 ```
 $ curl -O https://github.com/hyperledger/iroha/releases/tag/v0.75
