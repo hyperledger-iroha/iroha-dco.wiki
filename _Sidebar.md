@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Developer's Guide](Developer's-Guide)
   - [How to install](https://github.com/hyperledger/iroha/wiki/How-to-install)
+  - [How to contribute](https://github.com/hyperledger/iroha/wiki/How-to-contribute)
 - [Project Structure](Project-structure)
   - [use-cases](use-cases)
 - [Milestone Plan](Milestone-plan)
