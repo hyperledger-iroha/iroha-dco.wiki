@@ -22,37 +22,69 @@
    |       └------------------------┐    |
    |                                |    |
    |consensus building              |(5) |
-┌--┼---------┐             ┌--------V----v-┐     ┌-------┐
-| connection |(4)          |   repository  |-----| model |
-└-----┼------┘             └--------┼------┘     └-------┘
-      |                             |
+┌--┼---------┐             ┌--------V----v-┐     ┌------------┐
+| connection |(4)          |   runtime     |-----| permission |
+└-----┼------┘             |    ┌----------┤     └------------┘
+      |                    |    |repository| 
+      |                    └----┴---┼------┘
 Infra=┼=============================┼===========
       |implement                    |implement
-   ┌--┼---┐                      ┌--┼--┐
-   | grpc |                      | D B |
-   └------┘                      └-----┘
+   ┌--┼---┐                   ┌-----┼-----┐
+   | grpc |                   | Ametsuchi |
+   └------┘                   └-----------┘
 ```
 
 # File structure
 
 ```
-core/
-  ┣━ config    // config loader
-  ┣━ consensus // sumeragi
-  ┣━ cryptos   // sha3 / ed25519, (RSA?) and so on
-  ┣━ utils     // datetime / random / exception / logger 
-  ┣━ membership_service // view change / add peer
-  ┣━ chaincode // chaoncode machine (parser?, lxc?)
-  ┣━ runtime   // it had be called executor before. What is best name?
-  ┃   ┣━ permission // permission validator
-  ┃   ┗━ command    // operate some commands
-  ┣━ connection // grpc / (HTTP server?) 
-  ┗━ infra     // it contains implements what depend on other library. 
-      ┣━ config // loader with json.
-      ┣━ crypto // sha3 with keccak lib / ed25519 with orlp
-      ┗━ utils  // logger with spdlog
-include/generated // flatbuffers generated file      
-flatbuffers/    // flatbuffers scheme      
+.
+├── benchmark // code for benchmark 
+├── cmake     // code for benchmark 
+├── config    // sample config file
+├── core
+│   ├── ametsuchi // repository.  wrapper of ametsuchi.   
+│   ├── chaincode // In now, only directory. ;(
+│   ├── consensus // sumeragi's implementation
+│   ├── crypto    // public encryption / sha3 interfaces
+│   ├── infra     // code depend on other library implementation
+│   │   ├── ametsuchi // In now, ametsuchi is embedded
+│   │   │   ├── include
+│   │   │   │   └── ametsuchi
+│   │   │   │       ├── generated
+│   │   │   │       └── merkle_tree
+│   │   │   └── src
+│   │   │       └── ametsuchi
+│   │   │           └── merkle_tree
+│   │   ├── config           // config loader using json library.
+│   │   ├── connection       // grpc connection 
+│   │   ├── crypto           // sha3 with keccak lib / ed25519 with orlp
+│   │   └── service
+│   │       └── flatbuffers  // flatbuffers suppert service
+│   ├── membership_service   // peer service implementation 
+│   ├── runtime              // after consensus algorithm.
+│   ├── service              // other important function 
+│   └── utils                // logger, random, datetime and so on.
+├── docker      // docker file and build script
+├── docs        // document but, this wiki is better in now ;)
+├── peer        // contains int main(){}
+├── schema      // flatbuffers scheme 
+├── test        // test code
+│   ├── ametsuchi // ametsuchi's test
+│   │   ├── ametsuchi
+│   │   ├── generator
+│   │   └── module
+│   ├── ametsuchi_iroha 
+│   ├── module    // unit test
+│   │   ├── config
+│   │   ├── connection
+│   │   ├── crypto
+│   │   ├── expected
+│   │   ├── membership_service
+│   │   ├── service
+│   │   ├── utils
+│   │   └── vendor
+│   └── scenario // integrate test
+└── tools // tool
 ```
 
 # Microservice architecture (*from v1.1*)
