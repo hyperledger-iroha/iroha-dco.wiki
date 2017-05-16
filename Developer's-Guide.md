@@ -1,3 +1,35 @@
+## Environment
+Iroha uses docker, so you have to only ```docker  pull``` 
+  
+## Language
+- **C++14**  
+almost code is written in C++14, uses STL, template..., not use boost. 
+- **json**  
+config data is written in json
+- **flatbuffers scheme**  
+iroha's datamodel and connection data format is written in flatbuffer scheme  
+Could you read it? [flatbuffers_guide_writing_schema](http://google.github.io/flatbuffers/flatbuffers_guide_writing_schema.html)  
+  
+   
+### Dependencies 
+Iroha uses this libraries.
+- **flatbuffers**  
+data format library  [MizukiSonoko/flatbuffers](https://github.com/MizukiSonoko/flatbuffers)
+- **grpc**  
+connection library [grpc/grpc](https://github.com/grpc/grpc)  
+- **ametsuchi**   
+database library(forked by maintainer) [hyperledger/iroha-ametsuchi](https://github.com/hyperledger/iroha-ametsuchi)  
+- **ed2519**  
+public encryption library(forked by maintainer) [MizukiSonoko/ed25519](https://github.com/MizukiSonoko/ed25519)   
+- **KeccakCodePackage**  
+sha3 hash library [gvanas/KeccakCodePackage](https://github.com/gvanas/KeccakCodePackage)
+- **spdlog**  
+logger library [gabime/spdlog](https://github.com/gabime/spdlog)
+- **json**  
+json library [nlohmann/json](https://github.com/nlohmann/json)
+- **thread_pool**  
+thread pool library(forked by maintainer) [Warchant/thread-pool-cpp](https://github.com/Warchant/thread-pool-cpp)
+
 ## Build project
 
 ```bash
