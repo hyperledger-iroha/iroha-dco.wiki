@@ -20,24 +20,25 @@ Iroha has 2 version
 - [How to install](How-to-install)  
 - [Milestone Plan](Milestone-plan)
 
+
 ### API Reference
 - [Front APIs](APIs)
   - [grpc](grpc)
   - [rest](rest)
+- [Transaction](Transaction)
+  - [use case templates](useCaseTemplates)
+
+## For iroha core developers 
+- [Project Structure](Project-structure)
+- [Developer's Guide](Developer's-Guide)
+- [Networks](Networks)
+  - [Synchronize Ledger](Synchronize-Ledger)
 - [Consensus](Consensus)
   - [Sumeragi](Sumeragi)
 - [Services](Services)
   - [Crypto](Crypto)
   - [Hijiri](Hijiri)
-  - [Torii](Torii)
-- [Transaction](Transaction)
-  - [use case templates](useCaseTemplates)
-- [Networks](Networks)
-  - [Synchronize Ledger](Synchronize-Ledger)
-  
-## For iroha core developers 
-- [Project Structure](Project-structure)
-- [Developer's Guide](Developer's-Guide)
+  - [Torii](Torii)  
 - Proposals
   - [Chaincode](Chaincode)
   - [Permissions](Permissions)
