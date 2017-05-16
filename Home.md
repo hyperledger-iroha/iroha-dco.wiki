@@ -29,8 +29,10 @@ Iroha has 2 version
   - [use case templates](useCaseTemplates)
 
 ## For iroha core developers 
+
+- **[Developer's Guide](Developer's-Guide)**
+  - [How to contribute](How-to-contribute)
 - [Project Structure](Project-structure)
-- [Developer's Guide](Developer's-Guide)
 - [Networks](Networks)
   - [Synchronize Ledger](Synchronize-Ledger)
 - [Consensus](Consensus)
