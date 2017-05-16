@@ -1,5 +1,20 @@
 Welcome to the iroha wiki!
+Iroha has 2 version 
+- v0.75.0
+- v1.0.0 
 
+## v0.75
+- use protocol buffers and leveldb
+- define sample logic (tax, multi message, currency)
+- simple http server
+
+## v1.0
+- use flatbuffers and ametsuchi 
+- merkle tree  
+- asset, domain, ledger
+
+## Wiki contents 
+ 
 - [Home](Home)
 - [How to install](How-to-install)  
 - [Developer's Guide](Developer's-Guide)
