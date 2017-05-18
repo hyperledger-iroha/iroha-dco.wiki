@@ -15,8 +15,11 @@ We discuss next architecture in this
 [soramitsu.atlassian.net](https://soramitsu.atlassian.net/wiki/display/IS/Product+requirements)  
 
 # Contribute  
-Could you read ? [Developer's Guide](https://github.com/hyperledger/iroha/wiki/Developer's-Guide)
+Could you read? [Developer's Guide](https://github.com/hyperledger/iroha/wiki/Developer's-Guide)
 [CodeStyle](https://github.com/hyperledger/iroha/wiki/Developer's-Guide#codestyle)
+
+We make heavy use of gtest. Please write unit tests for all new code you contribute.
+
 ## Which of the branches is your best / 各ブランチの詳細
 - **release** : 安定板  
 - master : 基本  
