@@ -15,5 +15,7 @@ and "length-extension attacks (y = H(secret + x) and if  attacker knows value of
 So, it is the most secure of the current Hash algorithm.  
 [keccak](http://keccak.noekeon.org/)  
 
-sample
+sample  
+```
 sha3_256(iroha) = 91f2d81f6008bb98bb79e28b227f02b91b2642ad945213c2c1715d934feace01
+```
