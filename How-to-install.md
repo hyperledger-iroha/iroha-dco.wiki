@@ -18,7 +18,7 @@ $ docker run -u iroha -d -p 50051:50051 hyperledger/iroha-docker sh  -c "/iroha/
   
 and test(example)
 ```
-$ docker run -it --rm  hyperledger/iroha-docker sh -c "/iroha/bin/test_sumeragi $TARGET"
+$ docker run -it --rm  hyperledger/iroha-docker sh -c "/usr/local/iroha/bin/test_sumeragi $TARGET"
 IP:172.17.0.3
 RPC response: OK!!
 ```
