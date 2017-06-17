@@ -1,0 +1,1 @@
+Right now a rest API is not provided. If you would like to have one, please create an issue to request it or submit a pull request.
