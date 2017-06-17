@@ -10,9 +10,6 @@ Development versions are as follows.
 - asset creation and transfer capabilities
 - ametsuchi database
 - no chaincode (this will be in v1.0)
-
-# Wiki contents 
-- [Home](Home)
  
 ## For developers uses iroha
 - [How to install](How-to-install)  
