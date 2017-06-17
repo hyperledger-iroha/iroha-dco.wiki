@@ -1,1 +1,4 @@
-Currently [v1.0 beta](https://github.com/hyperledger/iroha/projects/2) has been released and we are working towards v1.1.
+- July - v0.95 release
+  - Basic asset functionality
+- Fall - v1.0 release
+  - Chaincode
