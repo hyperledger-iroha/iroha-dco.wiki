@@ -1,6 +1,8 @@
 ## Architecture
 
+The architecture for v1.0 is as follows. v0.95 is the same, only there is no chaincode in v0.95.
 
+![architecture](https://github.com/hyperledger/iroha/raw/develop/docs/architecture.png)
 
 ## Environment
 Iroha uses docker and docker hub, so you have to only ```docker  pull```   
