@@ -1,34 +1,9 @@
-
-
-# Flatbuffers scheme  
-All scheme is in [flatbuffers](https://github.com/hyperledger/iroha/tree/develop/flatbuffers).for now, develop branch. and grpc endpoint is written in　[endpoint.fbs]（https://github.com/hyperledger/iroha/blob/develop/flatbuffers/endpoint.fbs）
+# Protocol buffer scheme  
+All scheme is in [protocol buffers](https://github.com/google/protobuf). In the develop branch, the gRPC endpoint is written in　[api_service.proto]（https://github.com/hyperledger/iroha/blob/develop/schema/api_service.proto）
 
 ## Current endpoint
 ```
-table Query {
-  publicKey:         string (required);
-  signature:         Signature (required);
- 
-  //====  Used by Asset repository ====
-  ledgerId:          string;
-  domain:            string;
-  asset              string;
 
-  //====  Used by Transaction
-  limit:          uint;  
-}
-
-//== Endpoint ====
-rpc_service TransactionRepository {
-    get(Query):Response (streaming: "none");
-}
-// Used by getting Asset/Account information.
-rpc_service AssetRepository {
-    get(Query):Response (streaming: "none");
-}
-rpc_service Sumeragi {
-    Torii(Transaction):Response (streaming: "none");
-}
 ```
 ## Torii
 When client wants to change(add/update/remove), they should send transaction to Torii  
@@ -37,7 +12,7 @@ When client wants to change(add/update/remove), they should send transaction to 
   
 1. Create transaction  
 2. Send to Torii using grpc client  
-3. Check response value "OK" or "CANCELED"
+3. Check response value "OK" or "CANCELLED"
   
 # How to access iroha's data
   
