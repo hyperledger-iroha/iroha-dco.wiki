@@ -64,58 +64,6 @@ TEST(FunctionName, behaviorName) {
 set config file in $IROHA_HOME/config
 - config.json
 basically iroha's config.
-```
-{
-  "database_path":"/tmp/iroha_ledger",
-  "concurrency": 0,
-  "max_faulty_peers" : 1,
-  "pool_worker_queue_size": 1024,
-  "grpc_port": 50051,
-  "active_start": false,
-  "trusted_hosts": [
-    "172.17.0.2",
-    "172.17.0.3",
-    "172.17.0.4",
-    "172.17.0.5"
-  ],
-  "leader_ip" : "172.17.0.4"
-}
-```
-- sumeragi.json
-In first, iroha accesses the other node in sumeragi.json.   
-
-```
-{
-  "me":{
-    "ip":"172.17.0.5",
-    "name":"iori",
-    "publicKey":"GXQ/Gc2Ru3NLKiJ2mqC+ApG2sUWuG/jHJ6joAkuRe+s=",
-    "privateKey":"MHOhD2wbk/qZikko08nxvkbrRuWgUN02hi6oy6ASOEGz92DkaNXu3fOsw8plAsrdrFaq02iMKxIKPvRaVXRibQ=="
-  },
-  "group":[
-    {
-      "ip":"172.17.0.2",
-      "name":"mizuki",
-      "publicKey":"jDQTiJ1dnTSdGH+yuOaPPZIepUj1Xt3hYOvLQTME3V0="
-    },
-    {
-      "ip":"172.17.0.3",
-      "name":"toyama",
-      "publicKey":"Ck9+QXOV8Irc4akisnaqyQjXxVWgBLn7oYVmpjzk+uo="
-    },
-    {
-      "ip":"172.17.0.4",
-      "name":"kayano",
-      "publicKey":"+82J26BfmBVWgM25btA1+sRLDrWQch76b17v3tqbQvI="
-    },
-    {
-      "ip":"172.17.0.5",
-      "name":"iori",
-      "publicKey":"GXQ/Gc2Ru3NLKiJ2mqC+ApG2sUWuG/jHJ6joAkuRe+s="
-    }
-  ]
-}
-```   
 
 ## Run
 A execution file will be in iroha/build/bin. so  
