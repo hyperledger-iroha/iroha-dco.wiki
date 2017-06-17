@@ -1,6 +1,6 @@
 ## Architecture
 
-
+![architecture](https://github.com/hyperledger/iroha/raw/develop/docs/architecture.png)
 
 ## Environment
 Iroha uses docker and docker hub, so you have to only ```docker  pull```   
