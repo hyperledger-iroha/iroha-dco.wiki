@@ -4,6 +4,12 @@ The architecture for v1.0 is as follows. v0.95 is the same, only there is no cha
 
 ![architecture](https://github.com/hyperledger/iroha/raw/develop/docs/architecture.png)
 
+## Transaction flow
+
+The transaction flow for the v1.0 architecture is shown below. For v0.95, this is mostly the same, however only chaincode is not used.
+
+![transaction flow](https://github.com/hyperledger/iroha/raw/develop/docs/tx_flow.png)
+
 ## Environment
 Iroha uses docker and docker hub, so you have to only ```docker  pull```   
 [DockerHub](https://hub.docker.com/r/hyperledger/iroha-docker)
