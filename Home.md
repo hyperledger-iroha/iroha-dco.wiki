@@ -1,12 +1,6 @@
 Welcome to the iroha wiki!
-Iroha has 2 version 
-- v0.75.0
-- v0.95
 
-## v0.75
-- use protocol buffers and leveldb
-- define sample logic (tax, multi message, currency)
-- simple http server
+Development versions are as follows.
 
 ## v0.95
 - **This is the current version in the *develop* branch. Release is aimed for July**
