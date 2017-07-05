@@ -1,3 +1,5 @@
+The following is a proposal for v1.0 chaincode:
+
 Data that are stored in Iroha consist of two types:
  1. Objects
  2. Functions
