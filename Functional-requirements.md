@@ -1,4 +1,4 @@
-The basic goal of the system is to maintain different balances of digital assets via processing transactions. Transactions define changes in state for different accounts so this could be a change of assets that an account has, or creation of new assets. There are other different subgoals, such as to be able to add some metainformation along with assets – text messages, attachments. 
+The basic goal of the system is to maintain different balances of digital assets via processing transactions. Transactions define changes in state for different accounts so this could be a change of assets that an account has, or creation of new assets. There are other different subgoals, such as to be able to add some metainformation along with asset transfers – text messages, attachments. 
 
 ## Stakeholders
 **Client** – regular person, who want to create transactions of digital assets, or other features 
