@@ -1,4 +1,4 @@
-## Help
+## Communicate with Iroha community 
 
 To discuss Iroha project and get help you may use any of the following channels:
 
