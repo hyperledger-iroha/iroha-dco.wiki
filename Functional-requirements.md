@@ -1,0 +1,19 @@
+The basic goal of the system is to maintain different balances of digital assets via processing transactions. Transactions define changes in state for different accounts so this could be a change of assets that an account has, or creation of new assets. There are other different subgoals, such as to be able to add some metainformation along with assets – text messages, attachments. 
+
+## Stakeholders
+**Client** – regular person, who want to create transactions of digital assets, or other features 
+**Service provider** (financial institutions, insurance companies, governments etc.) – they provide services to their clients (end-users) 
+
+## Epics
+
+|#|Title|Epic user story|
+|---|---|---|
+|1|Domains, accounts|As a client, I want to have domains and accounts in the system|
+|2|Assets|As a client, I want to use assets in the system|
+|3|Peers|As a service provider, I want to store data in distributed network of nodes, so that I will lower expenses for the infrastructure regarding safety concerns|
+|4|Permissions|As a client, I want to have permissions which cover domains, assets, and accounts in the system|
+|5|Security|As a client, I want to use the system in a secure way|
+|6|API|As a service provider, I want to have external interface in the system which lets clients to use my services provided in the system so that I would have a bigger number of clients overall|
+|7|Validation|As a user, I want to be sure that no other user in the system can store fake data on the ledger, so that I trust the system|
+|8|Interledger communication|As a client, I want to use the Iroha and other ledgers seamlessly|
+|9|Smart contracts|As a standalone developer or company, I want to be able to write, save, update, delete, and execute smart contracts in the system, so that I can meet my business goals|
