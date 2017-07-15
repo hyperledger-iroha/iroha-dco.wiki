@@ -26,3 +26,6 @@
   - [Data model](Data-Model)
 - Release management
   - [Release stages](Iroha-release-lifecycle)
+- Product features
+  - [Functional requirements](Functional-requirements)
+  - Quality attributes
