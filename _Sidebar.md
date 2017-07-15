@@ -24,3 +24,5 @@
   - [Permissions](Permissions)
   - [API](API)
   - [Data model](Data-Model)
+- Release management
+  - [Release stages](Iroha-release-lifecycle)
