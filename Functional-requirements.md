@@ -4,6 +4,8 @@ The basic goal of the system is to maintain different balances of digital assets
 **Client** – regular person, who want to create transactions of digital assets, or other features 
 **Service provider** (financial institutions, insurance companies, governments etc.) – they provide services to their clients (end-users) 
 
+_to be extended_
+
 ## Epics
 
 |#|Title|Epic user story|
