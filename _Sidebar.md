@@ -29,4 +29,4 @@
   - [Release plan](Iroha-release-plan)
 - Product features
   - [Functional requirements](Functional-requirements)
-  - Quality attributes
+  - [Quality attributes](Quality-attributes)
