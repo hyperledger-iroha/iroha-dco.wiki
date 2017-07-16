@@ -1,7 +1,7 @@
 In Iroha project we follow combined approach of both iterative and incremental development of the product. There are different incremental versions of product to be released and Iroha project has this lifecycle for different development stages and maturity of the product versions:
 
-# Pre-alpha
-Pre-alpha version is an active design state of product features, which take place before formal testing. These activities include requirements analysis, software design, software development, and unit testing.
+# Preview
+Preview version is an active design state of product features, which take place before formal testing. These activities include requirements analysis, software design, software development, and unit testing.
 
 # Alpha
 Contains a limited subset of features, targeted in the production release. This stage initiates testing phase for the artifact, in order to validate and verify requirements for it and set quality metrics for the code.
