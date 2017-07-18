@@ -32,3 +32,4 @@
   - [Quality attributes](Quality-attributes)
 - Testing
   - [Analysis tools](Software-analysis-tools)
+  - [Quality plan](Quality-plan)
