@@ -6,8 +6,8 @@ gMock
 ## Links
 |Link|Comment|
 |----|--------|
-|gMock Dummies | Nice tutorial, that contains motivation of usage, remarks about process and short example |
-|custom types in gMock | Tutorial contains examples with different scenarios of mocking methods |
+|[gMock Dummies](https://github.com/google/googletest/blob/master/googlemock/docs/ForDummies.md)| Nice tutorial, that contains motivation of usage, remarks about process and short example |
+|[custom types in gMock](https://spin.atomicobject.com/2013/04/16/googlemock-custom-return-values/)| Tutorial contains examples with different scenarios of mocking methods |
 
 ***
 
