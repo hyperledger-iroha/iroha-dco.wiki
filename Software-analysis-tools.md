@@ -9,6 +9,8 @@ gMock
 |gMock Dummies | Nice tutorial, that contains motivation of usage, remarks about process and short example |
 |custom types in gMock | Tutorial contains examples with different scenarios of mocking methods |
 
+
+
 # Fuzzing 
 Fuzzing or fuzz testing is an automated software testing technique that involves providing invalid, unexpected, or random data as inputs to a computer program. The program is then monitored for exceptions such as crashes, or failing built-in code assertions or for finding potential memory leaks. (thanks, Wikipedia)
 ## Implementation
@@ -19,6 +21,8 @@ LibFuzzer
 |http://llvm.org/docs/LibFuzzer.html |	LibFuzzer description for fuzzing tool|
 |http://llvm.org/docs/LibFuzzer.html#examples | Examples of use|
 
+
+
 # Static Analysis
 Analysis of computer software that is performed without actually executing programs
 ## Implementation
@@ -27,6 +31,8 @@ cppcheck
 |Link|Comment|
 |----|--------|
 |http://cppcheck.sourceforge.net|cppcheck website|
+
+
 
 # Mutation testing
 https://en.wikipedia.org/wiki/Mutation_testing
@@ -37,6 +43,8 @@ mull
 |----|--------|
 |https://github.com/mull-project/mull | mull |
 
+
+
 # Resiliency tools
 Service, which identifies groups of systems and randomly terminates one of the systems in a group. The service operates at a controlled time (does not run on weekends and holidays) and interval (only operates during business hours).
 ##  Implementation
@@ -45,6 +53,8 @@ ChaosMonkey
 |Link|Comment|
 |----|--------|
 |https://github.com/Netflix/chaosmonkey | ChaosMonkey repo |
+
+
 
 # Dynamic Analysis
 ## Links
