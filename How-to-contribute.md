@@ -1,31 +1,45 @@
-Hello! Thanks your access this page. m(_ _)m |thanks|
+Contributions to Hyperledger Iroha project are very welcomed. Our community helps with:
 
-Iroha is open source project, and they has problem
-# Problem  
-## Normal contribute
-This is revisions list  
-It is small bug, refactoring, and add test.     
-https://github.com/hyperledger/iroha/issues/257    
-Add new function or module, api.  
-Could you tell me your opinion on gitter
-[Gitter](https://gitter.im/hyperledger-iroha/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+1. New features
+2. Defect discovery
+3. Bugfixes
+4. Documentation
 
-## Heavy contribute
-We discuss next architecture in this  
-[soramitsu.atlassian.net](https://soramitsu.atlassian.net/wiki/display/IS/Product+requirements)  
+To contribute, please follow this process:
 
-# Contribute  
-Could you read? [Developer's Guide](https://github.com/hyperledger/iroha/wiki/Developer's-Guide)
-[CodeStyle](https://github.com/hyperledger/iroha/wiki/Developer's-Guide#codestyle)
+## 1. Sign CLA agreement
+Please sign it via GitHub credentials: 
+[Developer Certificate of Origin Version 1.1](https://cla-assistant.io/hyperledger/iroha)
 
-We make heavy use of gtest. Please write unit tests for all new code you contribute.
+## 2. Talk to us
+Before writing any code, please discuss your intention with us, so that we can help you with your solution. It can also help to reduce situations with duplicated effort.
+ 
+Do anything that is more convenient to you:
+* Join [Hyperledger RocketChat](https://chat.hyperledger.org/) #iroha channel
+* Open new issue in GitHub or discuss existing issue
+* Join telegram Iroha chat [add link later]
+* Use mailing list to discuss hyperledger-iroha@lists.hyperledger.org
+* Communicate in [Gitter chat](https://gitter.im/hyperledger-iroha/Lobby) with our development community 
 
-## Which of the branches is your best / 各ブランチの詳細
-- **release** : 安定板  
-- master : 基本  
-- develop : 次期バージョン用ブランチ  
-- feature/** : 機能追加用ブランチ  
-- hotfix/**  : 修正用ブランチ  
-  
-Basically you have to fork, and Pull request. 
-And We review and merge it
+## 3. Check codestyle
+
+Take a look briefly at [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) and use linter to check your code before creating pull request.
+
+## 4. Get acquainted with design
+
+As you are going to discuss your change in prior, we will help you to understand design of the system. Please, check [TBD] page to understand responsibilities of components and interfaces.
+
+## 5. Test your code
+
+Please, follow test policy [TBD] for the code you write.
+
+## 6. Create pull request
+
+Follow gitflow approach to create a branch for your code:
+* feature/whatever-feature-you-implement, create a branch from develop
+* fix/whatever-you-fix-in-develop
+* hotfix/whatever-you-fix-in-master
+
+After the code is reviewed by a maintainer, and any requested changes were made, this maintainer will *rebase* your code rather than merging it to keep git tree tidy and beautiful.
+
+Thank you for your interest to Iroha project!
