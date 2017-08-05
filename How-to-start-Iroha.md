@@ -28,4 +28,4 @@ An example block can be found here: [Genesis block](https://raw.githubuserconten
 
 ## Start up the server
 
-```./irohad --config ./iroha.conf --genesis_block ./zero.block```
+`./irohad --config ./iroha.conf --genesis_block ./zero.block`
