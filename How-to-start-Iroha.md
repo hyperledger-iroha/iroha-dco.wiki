@@ -20,11 +20,11 @@ To bootstrap Iroha peer network, you will need to create configuration file in J
 ```
 
 ## Genesis block
-Each peer in the same Iroha network must have the same genesis block. Genesis block is passed as a parameter to Irohad binary.
+Each peer in the same Iroha network must have the same genesis block. Genesis block is passed as a parameter to Irohad binary and is essentially a JSON document which contains transactions for zero block in the chain. It should be adjusted so that it will contain information, which is sufficient to perform functionality in the system.
 
 [TBD: after preview add description on how to generate genesis block and its format]
 
-An example block can be found here: [TBD]
+An example block can be found here: [Genesis block](https://raw.githubusercontent.com/hyperledger/iroha/develop/docs/zero.block)
 
 ## Start up the server
 
