@@ -17,13 +17,13 @@ Before writing any code, please discuss your intention with us, so that we can h
 Do anything that is more convenient to you:
 * Join [Hyperledger RocketChat](https://chat.hyperledger.org/) #iroha channel
 * Open new issue in GitHub or discuss existing issue
-* Join telegram Iroha chat [add link later]
+* Join telegram Iroha chat [TBD]
 * Use mailing list to discuss hyperledger-iroha@lists.hyperledger.org
 * Communicate in [Gitter chat](https://gitter.im/hyperledger-iroha/Lobby) with our development community 
 
 ## 3. Check codestyle
 
-Take a look briefly at [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) and use linter to check your code before creating pull request.
+Take a look briefly at [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) and use linter [TBD] to check your code before creating pull request.
 
 ## 4. Get acquainted with design
 
