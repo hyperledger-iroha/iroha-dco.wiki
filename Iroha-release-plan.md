@@ -14,4 +14,4 @@
 | Version | Release date |
 |---------|--------------|
 |[v0.75](https://github.com/hyperledger/iroha/releases/tag/v0.75)| March 2017 |
-|[v0.75](https://github.com/hyperledger/iroha/releases/tag/v0.95)| August 2017 |
+|[v0.95](https://github.com/hyperledger/iroha/releases/tag/v0.95)| August 2017 |
