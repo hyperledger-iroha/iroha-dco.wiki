@@ -5,9 +5,9 @@ Installed and launched postgres & redis. [TBD: add libraries]
 To bootstrap Iroha peer network, you will need to create configuration file in JSON format.
 
 ## Configuration file
-"block_store_path" — is a path to folder where blocks will be stored
-"torii_port" — port for communication between client and node 
-"pg_opt" - postgres parameters (check below)
+* "block_store_path" — is a path to folder where blocks will be stored
+* "torii_port" — port for communication between client and node 
+* "pg_opt" - postgres parameters (check below)
 
 ```
 {
