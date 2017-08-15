@@ -1,3 +1,5 @@
+NOTE: we use the standard Hyperledger release taxonomy: https://wiki.hyperledger.org/community/release_taxonomy
+
 ## Release plan
 
 | Version | Expected release date | Release stage |
