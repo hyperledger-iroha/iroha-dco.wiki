@@ -11,10 +11,10 @@ To bootstrap Iroha peer network, you will need to create configuration file in J
 
 ```
 {
-  "block_store_path" : "/home/andrei/CLionProjects/iroha/block_store/",
+  "block_store_path" : "/opt/iroha/build/bin/block_store/",
   "torii_port" : 50051,
-  "pg_opt" : "host=localhost port=5432 user=postgres password=mysecretpassword",
-  "redis_host" : "localhost",
+  "pg_opt" : "host=iroha501_postgres_1 port=5432 user=iroha password=helloworld",
+  "redis_host" : "iroha501_redis_1",
   "redis_port" : 6379
 }
 ```
