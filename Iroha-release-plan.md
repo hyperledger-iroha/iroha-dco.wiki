@@ -7,7 +7,7 @@ NOTE: we use the standard Hyperledger release taxonomy: https://wiki.hyperledger
 |[v0.95](https://github.com/hyperledger/iroha/wiki/Iroha-v0.95-feature-description)| August 2017 | Preview |
 |[v0.95](https://github.com/hyperledger/iroha/wiki/Iroha-v0.95-feature-description)| September 2017 | Alpha |
 |[v0.95](https://github.com/hyperledger/iroha/wiki/Iroha-v0.95-feature-description)| TBD | Beta |
-|v1.0| End of October 2017 | Preview |
+|v1.0| TBD | Preview |
 |[v0.95](https://github.com/hyperledger/iroha/wiki/Iroha-v0.95-feature-description)| TBD | Release Candidate |
 
 
