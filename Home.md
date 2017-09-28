@@ -3,7 +3,7 @@ Welcome to the iroha wiki!
 Development versions are as follows.
 
 ## v0.95
-- **This is the current version in the *develop* branch. Release is aimed for July**
+- **This is the current version in the *develop* branch.
 - use protocol buffers and leveldb
 - completed consensus algorithm
 - completed peer service
