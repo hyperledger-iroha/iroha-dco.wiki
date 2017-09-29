@@ -1,6 +1,0 @@
-- July - v0.95 release
-  - Basic asset functionality
-  - Multiple signature accounts
-  - Username-based account addressing
-- Fall - v1.0 release
-  - Chaincode
