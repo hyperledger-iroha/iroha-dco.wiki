@@ -1,6 +1,6 @@
-Welcome to the iroha wiki!
+Welcome to the Iroha wiki!
 
-Development versions are as follows.
+Please, refer to https://hyperledger.github.io/iroha-api to get familiar with external Iroha API.
 
 ## v0.95
 - **This is the current version in the *develop* branch.
