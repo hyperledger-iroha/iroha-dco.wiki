@@ -1,1 +1,0 @@
-Izanami is the service that peers use to synchronize their data with other peers on the network. This is used by new servers that join the network and by servers that go offline and later come online, requiring synchronization with the current state.
