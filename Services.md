@@ -1,2 +1,0 @@
-* [Torii](Torii)
-* [Izanami](Izanami)
