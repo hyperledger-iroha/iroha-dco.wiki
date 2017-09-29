@@ -1,1 +1,0 @@
-[*Sumeragi*](Sumeragi) is Iroha's Byzantine fault tolerant distributed consensus system. The order of validating servers in Sumeragi is decided using the [*Hijiri*](Hijiri) reputation system.
