@@ -2,6 +2,13 @@
 
 ***
 
+## Getting started
+
+1. Start with reading [contribution guide](https://github.com/hyperledger/iroha/wiki/How-to-contribute)  
+2. Setup Iroha development environment. Follow [the guide](https://hyperledger.github.io/iroha-api/#build). You are suggested to use IDE of your choice, and if you may obtain JetBrains CLion — you'd better use it.
+3. Build the system, explore its capabilities with CLI and tests.
+4. Communicate with Maintainers team by any means available to resolve your questions.
+
 ## Quick navigation
 
 | API | Guides & Tutorials | Architecture | Feature set | Quality Assurance & Benchmarking |
