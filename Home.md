@@ -1,8 +1,11 @@
-Welcome to the Iroha wiki!
+<img src="https://raw.githubusercontent.com/hyperledger/iroha/0396a7879f018b1dad029ee7b3b04240930b5f68/docs/iroha_logo.png" width="400px"/>
 
-Please, refer to https://hyperledger.github.io/iroha-api to get familiar with external Iroha API.
+<br/>
 
-## v0.95
+Welcome to the Iroha wiki! Please, explore topics for documentation in the sidebar on the right.
+
+## Current state
+### v0.95
 - **This is the current version in the *develop* branch.
 - use protocol buffers and leveldb
 - completed consensus algorithm
@@ -10,3 +13,5 @@ Please, refer to https://hyperledger.github.io/iroha-api to get familiar with ex
 - asset creation and transfer capabilities
 - ametsuchi database
 - no chaincode (this will be in v1.0)
+
+## Quick navigation
