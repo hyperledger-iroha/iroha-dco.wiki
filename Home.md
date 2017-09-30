@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/hyperledger/iroha/fix/docs/docs/iroha_logo.png" width="400px/">
+<img src="https://raw.githubusercontent.com/hyperledger/iroha/fix/docs/docs/iroha_logo.png" />
 
 <p>Welcome to Iroha wiki! Please, explore topics for documentation in the sidebar on the right.</p>
 
