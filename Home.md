@@ -1,6 +1,14 @@
-![Iroha Logo](https://raw.githubusercontent.com/hyperledger/iroha/0396a7879f018b1dad029ee7b3b04240930b5f68/docs/iroha_logo.png)
+<div style="margin: auto;">
+<img src="https://raw.githubusercontent.com/hyperledger/iroha/0396a7879f018b1dad029ee7b3b04240930b5f68/docs/iroha_logo.png" width="300px/">
+<br>
+</div>
 
-Welcome to Iroha wiki! Please, explore topics for documentation in the sidebar on the right.
+
+
+
+
+
+<p>Welcome to Iroha wiki! Please, explore topics for documentation in the sidebar on the right.</p>
 
 
 ## Current state
