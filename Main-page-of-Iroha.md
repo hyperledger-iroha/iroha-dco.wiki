@@ -9,7 +9,7 @@
 ||||||
 
 ## Current state
-Version v0.95 Preview:
+_Version v0.95 Preview:_
 - Transport layer: Google protobuf & gRPC 
 - Pluggable consensus layer: YAC consensus algorithm (sunny day scenario)
 - Peer service (w/o hot join of peers)
