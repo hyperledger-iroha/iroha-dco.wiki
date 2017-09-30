@@ -7,7 +7,7 @@
 | API | Guides & Tutorials | Architecture | Feature set | Quality Assurance & Benchmarking |
 |-----|--------------------|--------------|-------------|----------------------------------|
 | [Commands](https://hyperledger.github.io/iroha-api/#commands) | [Hands-on video](https://www.youtube.com/watch?v=Hf_5j0b6TZM&feature=youtu.be)|[Data model](https://soramitsu.atlassian.net/wiki/spaces/IS/pages/165734/Data+model)|||
-| [Queries](https://hyperledger.github.io/iroha-api/#queries) ||[Component diagram](https://soramitsu.atlassian.net/wiki/spaces/IS/pages/1725585/Class+diagram+for+v0.95)|||
+| [Queries](https://hyperledger.github.io/iroha-api/#queries) |[Launching Iroha on multiple nodes](https://soramitsu.atlassian.net/wiki/spaces/IS/pages/12517377/Create+swarm+network+of+Iroha+nodes)|[Component diagram](https://soramitsu.atlassian.net/wiki/spaces/IS/pages/1725585/Class+diagram+for+v0.95)|||
 
 ## Current state
 _Version v0.95 Preview:_
