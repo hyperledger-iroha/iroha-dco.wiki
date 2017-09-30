@@ -1,20 +1,24 @@
-<img src="https://raw.githubusercontent.com/hyperledger/iroha/fix/docs/docs/iroha_logo.png" />
+<img src="https://github.com/hyperledger/iroha/blob/fix/docs/docs/iroha_header.png" />
 
-<p>Welcome to Iroha wiki! Please, explore topics for documentation in the sidebar on the right.</p>
-
-
-## Current state
-### v0.95
-- **This is the current version in the *develop* branch.
-- use protocol buffers and leveldb
-- completed consensus algorithm
-- completed peer service
-- asset creation and transfer capabilities
-- ametsuchi database
-- no chaincode (this will be in v1.0)
+***
 
 ## Quick navigation
 
-| Tables        | Are           | Cool  |
-| ------------- |---------------|-------|
-| col 3 is      | right-aligned ||
+| API | Guides & Tutorials | Architecture | Feature set | Quality Assurance & Benchmarking |
+|-----|--------------------|--------------|-------------|----------------------------------|
+||||||
+
+## Current state
+Version v0.95 Preview:
+- Transport layer: Google protobuf & gRPC 
+- Pluggable consensus layer: YAC consensus algorithm (sunny day scenario)
+- Peer service (w/o hot join of peers)
+- RBAC permission model (ETA: start of October 2017)
+- CQRS (command-query responsibility segregation)
+- Builds in Linux, macOS, docker environment
+- Interactive and batch mode for C++ CLI (console line interface) client application
+- Tracking state of transaction with RxCpp
+- Ametsuchi database 
+    - blockstore — flat files
+    - ledger state (_world state view_) — PostgreSQL
+    - block index — Redis
