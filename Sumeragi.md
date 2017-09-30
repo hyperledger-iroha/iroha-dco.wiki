@@ -33,3 +33,30 @@ When syncing nodes with each other, valid parts of the Merkel tree are shared un
 ### 2.9. Data synchronization and retrieval
 
 The state with the Merkle root that has the most transactions in the Merkle tree and has 2*f*+1 signatures of validating servers is the most advanced state. 
+
+
+```
+                                                  ..|..
+                                                 ..*|*..
+                                                .>*\*/*<.
+             ..|..                              .--*O*--.                
+            ..*|*..          ..|..              .>*/*\*<.          *|*   
+           .>*\*/*<.        ..*|*..              /.*|*.\          *\*/*  
+           .--*O*--.       .>*\*/*<.               ^|^            -*O*-  
+           .>*/*\*<.       .--*O*--.                |             */*\*  
+            /.*|*.\        .>*/*\*<.                |              *|*           
+              ^|^           /.*|*.\                 |               |    
+               |              ^|^                                   |    
+               |               |                                    |    
+               |               |                                    |    
+                               |                                    |    
+                               |                    
+                               |               ::::::::::..       ...       ::   .:   :::.
+                                 ━━┬──┏─┓──┬━━ ;;;;;;;``;;;;   .;;;;;;;.   ,;;   ;;,  ;;`;;
+                                  ━┼──┗─┛──┼━  [[[ [[[,/[[['  ,[[     \[[,,[[[,,,[[[ ,[[ '[[,
+                                   │       │   $$$ $$$$$$c    $$$,     $$$"$$$"""$$$c$$$cc$$$c
+                                   │       │   888 888b "88bo,"888,_ _,88P 888   "88o888   888,
+                                   ┃       ┃   MMM MMMM   "W"   "YMMMMMP"  MMM    YMMYMM   ""`
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┻━━━━━━━┻━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+```
