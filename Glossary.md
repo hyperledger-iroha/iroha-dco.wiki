@@ -1,5 +1,3 @@
-# Glossary
-
 This page contains terms, such as names of components, or acronyms.
 
 ***
