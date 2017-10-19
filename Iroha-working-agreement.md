@@ -87,7 +87,8 @@ After the code is reviewed by a maintainer, and any requested changes were made,
 
 ## 3.1 Circle CI and Codecov.io 
 
-Each build is done via Circle CI to check compiling time errors and run the tests to measure coverage in Codecov.io. Each commit to the repository is build in Circle CI, in docker environment with Redis and Postgres. Build status is shown per each commit in GitHub commit history.
+Circle CI is used for checking compiling time errors and to run the tests to measure coverage in Codecov.io. 
+Each commit to the repository triggers build in Circle CI. Build status is shown per each commit in GitHub commit history, as well status per regression tests.
 
 # 4 Pull requests
 
