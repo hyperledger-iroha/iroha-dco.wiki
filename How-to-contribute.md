@@ -40,6 +40,6 @@ Follow gitflow approach to create a branch for your code:
 * fix/whatever-you-fix-in-develop
 * hotfix/whatever-you-fix-in-master
 
-After the code is reviewed by a maintainer, and any requested changes were made, this maintainer will *rebase* your code rather than merging it to keep git tree tidy and beautiful.
+Follow the flow in Iroha working agreement.
 
 Thank you for your interest to Iroha project!
