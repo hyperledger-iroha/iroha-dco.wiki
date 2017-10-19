@@ -80,8 +80,8 @@ Process of rebase and merge is shown at http://soramitsu.atlassian.net/wiki/spac
 
 - 2.6.1 **The first line should always be 50 characters** or less and that it should be followed by a blank line.
 - 2.6.2 **Each commit should represent one type of change**. For example if you’re working on re-formatting Iroha code, don’t commit the files you work on one at a time. Edit them all, then add them all to one commit, with the commit message “Code formatting.”
-- 2.6.3 *Make your commit message as descriptive as possible*. Include as much information as you can. Explain anything that the file diffs themselves won’t make apparent.
-- 2.6.4 *Use present simple rather that past simple to describe changes*. Rather than writing messages that say what a committer has done — it's better to consider these messages as the instructions for what is going to be done after the commit is applied on the repo. So write a message like this: "Fix bug#1234" instead of "Fixed bug #1234".
+- 2.6.3 **Make your commit message as descriptive as possible**. Include as much information as you can. Explain anything that the file diffs themselves won’t make apparent.
+- 2.6.4 **Use present simple rather that past simple to describe changes**. Rather than writing messages that say what a committer has done — it's better to consider these messages as the instructions for what is going to be done after the commit is applied on the repo. So write a message like this: "Fix bug#1234" instead of "Fixed bug #1234".
 
 # 3 Continuous Integration
 
