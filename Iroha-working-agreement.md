@@ -12,8 +12,7 @@ It contains following types of issues:
 GitHub issues, at https://github.com/hyperledger/iroha/issues
 
 ## 1.3 Keeping consistency
-Each week, Community Manager conducts grooming of backlog in primary tool and checks the consistency of issues.
-It also involves copying issues from GitHub to JIRA and updating their status, so that community may know the state of issue.
+Each week, Community Manager conducts grooming of backlog in primary tool and checks the consistency of issues. This also involves copying issues from GitHub to JIRA and updating their status, so that community may know the state of issue.
 
 # 2 Version control system 
 
@@ -21,7 +20,7 @@ It also involves copying issues from GitHub to JIRA and updating their status, 
 To store the changes and sync codebase between developers, we use git version control system.
 
 ## 2.2 Contribution process
-Contibution to Iroha project is done via pull request to develop branch. Each pull request should be reviewed and approved at least two developers from maintainers team.
+Contibution to Iroha project is done via pull request to develop branch. Each pull request should be reviewed and approved by at least two developers from maintainers team.
 
 ## 2.3 Notion of a trunk
 
