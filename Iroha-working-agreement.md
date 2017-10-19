@@ -106,7 +106,7 @@ Pull requests notes are required because they start the discussion of technical 
 
 ## 4.4 How to select reviewers 
 
-Based on GitHub statistics for code changes. Ask people, who might be good at it, and worked with that code segment. Do not ask people to review if they are assigned to 3 and more PRs currently.
+Based on GitHub statistics for code changes. Ask people, who might be good at it, and worked with that code segment. Do not ask people to review  if they are assigned to 3 and more PRs currently.
 
 ## 4.5 How much review rounds are allowed?
 
