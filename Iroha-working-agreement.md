@@ -4,6 +4,7 @@ In Hyperledger Iroha we have following means to manage development issues:
 ## 1.1 Primary tool
 JIRA tracking software, deployed at http://soramitsu.atlassian.net
 It contains following types of issues:
+- Epics
 - User Stories
 - Tasks 
 - Bugs
@@ -102,7 +103,7 @@ Pull requests notes are required because they start the discussion of technical 
 
 ## 4.3 Number of approvals before PR is accepted
 
-2
+Two
 
 ## 4.4 How to select reviewers 
 
