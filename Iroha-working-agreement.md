@@ -38,18 +38,18 @@ Master branch contains all release versions of project. Important note: master b
 
 ### 2.4.2 Develop
 
-Branch contains current general development state of project. Develop contains working and tested code. API might be unstable and changed a lot in short period.
+Branch contains current general development state of project. Develop contains working and tested code. API might be unstable and changed a lot in a short period.
 
 ### 2.4.3 Feature
 
-Most used type of branches for contributions. Feature represents a new functionality, being added into the system, which is generally a user story or task with new functionality.
+Most used type of branch for contributions. Feature represents a new functionality, being added into the system, which is generally a user story or task.
 
-Feature branch is created from Develop branch. 
-This type of branch is trunk, which means it may contain sub-branches to provide process of easy progressive review of code segments — like sub-tasks for user story.
-To finish development of feature in CVS, it should be:
-1. rebased onto develop, 
-2. force pushed with rebased develop to close PR and check all GitHub steps passed
-3. if passed — merged into develop in interactive mode
+Feature branch is created from Develop branch. This type of branch is a trunk.
+To finish development of feature in CVS:
+1. Rebase onto develop 
+2. Force push with rebased develop to feature branch 
+3. Check all GitHub steps passed
+4. Merge into develop in interactive mode
 
 ### 2.4.4 Fix
 
@@ -60,7 +60,7 @@ Fix branch should contain:
 
 ### 2.4.5 Hotfix
 
-Hotfix is created when a critical or severe defect was discovered in release, which has to fixed immediately.
+Hotfix is created when a critical or severe defect was discovered in release, which must be fixed immediately.
 Hotfix branch should contain:
 - Code that resolves defect
 
@@ -73,15 +73,15 @@ Branches that resolve technical debt in the project should be prefixed with “r
 
 ## 2.5 Merging with develop
 
-After the code is reviewed by a maintainer, and any requested changes were made, the code will be rebased and merged rather than merging it to keep git tree tidy and beautiful.
-Process of rebase and merge is shown at http://soramitsu.atlassian.net/wiki/spaces/IS/pages/11173889/Rebase+and+merge+guide
+After the code is reviewed by a maintainer, and any requested changes were made,
+**the person who opened PR rebases and merges the code**, rather than only merging it to keep git tree tidy and beautiful. Process of rebase and merge is shown at http://soramitsu.atlassian.net/wiki/spaces/IS/pages/11173889/Rebase+and+merge+guide
 
 ## 2.6 Commit rules
 
-- 2.6.1 **The first line should always be 50 characters** or less and that it should be followed by a blank line.
-- 2.6.2 **Each commit should represent one type of change**. For example if you’re working on re-formatting Iroha code, don’t commit the files you work on one at a time. Edit them all, then add them all to one commit, with the commit message “Code formatting.”
+- 2.6.1 **The first line should always be 50 characters or less** and then it should be followed by a blank line.
+- 2.6.2 **Each commit should represent one type of change**. For example if you’re working on re-formatting Iroha code, don’t commit the files you work on one at a time. Edit them all, then add them all to one commit, with the commit message “Format code.”
 - 2.6.3 **Make your commit message as descriptive as possible**. Include as much information as you can. Explain anything that the file diffs themselves won’t make apparent.
-- 2.6.4 **Use present simple rather that past simple to describe changes**. Rather than writing messages that say what a committer has done — it's better to consider these messages as the instructions for what is going to be done after the commit is applied on the repo. So write a message like this: "Fix bug#1234" instead of "Fixed bug #1234".
+- 2.6.4 **Use present simple rather that past simple to describe changes**. And any present tense in general. Rather than writing messages that say what a committer has done — it's better to consider these messages as the instructions for what is going to be done after the commit is applied on the repo. So write a message like this: "Fix bug#1234" instead of "Fixed bug #1234".
 
 # 3 Continuous Integration
 
