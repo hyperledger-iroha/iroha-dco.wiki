@@ -24,7 +24,7 @@ _Version v0.95 Preview:_
 - Transport layer: Google protobuf & gRPC 
 - Pluggable consensus layer: YAC consensus algorithm (sunny day scenario)
 - Peer service (w/o hot join of peers)
-- RBAC permission model (ETA: start of October 2017)
+- RBAC permission model
 - CQRS (command-query responsibility segregation)
 - Builds in Linux, macOS, docker environment
 - Interactive and batch mode for C++ CLI (console line interface) client application
