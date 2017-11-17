@@ -75,7 +75,7 @@ Branches that resolve technical debt in the project should be prefixed with “r
 ## 2.5 Merging with develop
 
 After the code is reviewed by a maintainer, and any requested changes were made,
-**the person who opened PR rebases and merges the code**, rather than only merging it to keep git tree tidy and beautiful. Process of rebase and merge is shown at http://soramitsu.atlassian.net/wiki/spaces/IS/pages/11173889/Rebase+and+merge+guide
+**the [team of maintainers](https://github.com/orgs/hyperledger/teams/iroha-maintainers/members) is rebasing and merging it**, rather than only merging it to keep git tree tidy and beautiful. Process of rebase and merge is shown at http://soramitsu.atlassian.net/wiki/spaces/IS/pages/11173889/Rebase+and+merge+guide
 
 ## 2.6 Commit rules
 
