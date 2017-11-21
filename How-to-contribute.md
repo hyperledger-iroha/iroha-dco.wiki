@@ -47,6 +47,7 @@ Follow gitflow approach to create a branch for your code:
 * feature/whatever-feature-you-implement, create a branch from develop
 * fix/whatever-you-fix-in-develop
 * hotfix/whatever-you-fix-in-master
+
 Follow the flow in Iroha working agreement.
 
 Thank you for your interest to Iroha project!
