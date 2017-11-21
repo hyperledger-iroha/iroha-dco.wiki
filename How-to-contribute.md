@@ -37,13 +37,16 @@ As you are going to discuss your change in prior, we will help you to understand
 
 Please, follow test policy for the code you write. New code should be covered by at least 80% (see coverage reports in pull requests). 
 
-## 7. Create pull request
+## 7. Sign-off your commits
+
+Please use -s option to sign your commits in order to pass the checks of [DCO](https://github.com/probot/dco).
+
+## 8. Create pull request
 
 Follow gitflow approach to create a branch for your code:
 * feature/whatever-feature-you-implement, create a branch from develop
 * fix/whatever-you-fix-in-develop
 * hotfix/whatever-you-fix-in-master
-
 Follow the flow in Iroha working agreement.
 
 Thank you for your interest to Iroha project!
