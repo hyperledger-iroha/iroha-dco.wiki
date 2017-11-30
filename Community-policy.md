@@ -35,7 +35,7 @@ Among the maintainers team a person, who is in charge of tracking the progress o
 |Title|Data|
 |---|---|
 |Name|Bogdan Vaneev|
-|GitHub profile|([@Warchant](https://github.com/Warchant))|
+|GitHub profile|[@Warchant](https://github.com/Warchant)|
 |e-mail|warchantua@gmail.com|
 |Chats|telegram - @bv_o0|
 |Period|November 2017 - 15th of December 2017|
