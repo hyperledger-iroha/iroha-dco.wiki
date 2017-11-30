@@ -1,4 +1,4 @@
-In our project, we as maintainers of Hyperledger Iroha want to create a friendly environment for the contributors, who are suggesting changes to code or documentation, process or tools — whatever needs an improvement to be better as you think. These suggestions are very valuable for us as it shows the product from a different perspective, and in this case, we can have Iroha which suits everyone.
+In our project, we as maintainers of Hyperledger Iroha want to create a friendly environment for the contributors, who are suggesting changes to code or documentation, process or tools — whatever needs an improvement to get better in your opinion. These suggestions are very valuable for us as it shows the product from a different perspective, and in this case, we can have Iroha which suits everyone.
 
 In order to create such environment, we are performing following actions as the part of our process:
 
