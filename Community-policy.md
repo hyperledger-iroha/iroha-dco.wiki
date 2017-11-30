@@ -1,4 +1,4 @@
-In our project, we as maintainers of Hyperledger Iroha want to create a friendly environment for the contributors, who are suggesting changes to code or documentation, process or tools — whatever needs an improvement to be better as you think. These suggestions are very valuable for us as it shows the product from different perspective and only in this case we can have Iroha which suits everyone.
+In our project, we as maintainers of Hyperledger Iroha want to create a friendly environment for the contributors, who are suggesting changes to code or documentation, process or tools — whatever needs an improvement to be better as you think. These suggestions are very valuable for us as it shows the product from a different perspective, and in this case, we can have Iroha which suits everyone.
 
 In order to create such environment, we are performing following actions as the part of our process:
 
@@ -7,7 +7,7 @@ This includes (but not limited to) the following:
 * release notes
 * tasks selected for next iteration
 * new requirements to be implemented
-* new challenging and good first time issues 
+* new challenging and good first-time issues 
 * new members of maintainers team
 
 ## Collect suggestions for improvements and defects found in a formal way
@@ -16,13 +16,13 @@ Previously, having no or limited process on how to handle suggestions for improv
 1. Collection of change requests via GitHub issues.
 2. Development of lightweight process, which includes statuses and requirements for transitions between such statuses.
 3. Set of document templates and examples for them.
-4. Bot which will check conformance to the process and docs (optional).
+4. A bot which will check conformance to the process and docs (optional).
 
 ## Progress weekly sessions with the community (Iroha Dev meeting)
-Such meetings include informing contributors and newcomers about current progress, help to answer questions related to development tools, process, and Hyperledger Iroha as a whole. The schedule and agenda is posted on each Monday, defacto including Q&A in each session. 
+Such meetings include informing contributors and newcomers about current progress, help to answer questions related to development tools, process, and Hyperledger Iroha as a whole. The schedule and agenda are posted on each Monday, defacto including Q&A in each session. 
 
 ## Tools used
-To stay in touch with diverse community of developers we are using:
+To stay in touch with a diverse community of developers we are using:
 * Gitter.im
 * Telegram chat
 * Rocket chat of Linux Foundation
@@ -30,7 +30,7 @@ To stay in touch with diverse community of developers we are using:
 * Zoom.us and hangouts for Iroha Dev meeting
 
 ## Community manager
-Among the maintainers team a person, who is in charge of tracking the progress of all the activities listed and in charge of strategy of working with the community, is selected by voting of maintainers team each month. The results of voting is posted in channels updated here in the policy.
+Among the maintainers' team a person, who is in charge of tracking the progress of all the activities listed and in charge of the strategy of working with the community, is selected by voting of maintainers team each month. The results of the voting are posted in channels updated here in the policy.
 
 |Title|Data|
 |---|---|
