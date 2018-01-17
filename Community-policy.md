@@ -34,7 +34,7 @@ Among the maintainers' team a person, who is in charge of tracking the progress 
 
 |Title|Data|
 |---|---|
-|Name|Bogdan Vaneev|
+|Name|Bulat Nasrulin|
 |GitHub profile|[@grimadas](https://github.com/grimadas)|
 |e-mail|bulat.nasrulin@gmail.com|
 |Chats|telegram - @grimadas|
