@@ -30,12 +30,11 @@ To stay in touch with a diverse community of developers we are using:
 * Zoom.us and hangouts for Iroha Dev meeting
 
 ## Community manager
-Among the maintainers' team a person, who is in charge of tracking the progress of all the activities listed and in charge of the strategy of working with the community, is selected by voting of maintainers team each month. The results of the voting are posted in channels updated here in the policy.
+Among the maintainers' team a person, who is in charge of tracking the progress of all the activities listed and in charge of the strategy of working with the community, is selected by voting of maintainers team. The results of the voting are posted in channels updated here in the policy.
 
 |Title|Data|
 |---|---|
 |Name|Bogdan Vaneev|
-|GitHub profile|[@Warchant](https://github.com/Warchant)|
-|e-mail|warchantua@gmail.com|
-|Chats|telegram - @bv_o0|
-|Period|November 2017 - 15th of December 2017|
+|GitHub profile|[@grimadas](https://github.com/grimadas)|
+|e-mail|bulat.nasrulin@gmail.com|
+|Chats|telegram - @grimadas|
