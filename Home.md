@@ -1,4 +1,4 @@
-<img src="https://github.com/hyperledger/iroha/blob/develop/docs/iroha_header.png" />
+<img src="https://github.com/hyperledger/iroha/blob/develop/docs/image_assets/iroha_header.png" />
 
 ***
 
