@@ -2,4 +2,4 @@
 
 ***
 
-Thanks for you interest to the project. Our documentation is available at http://iroha.readthedocs.io 
+Thank you for your interest to the project. Our documentation is available at http://iroha.readthedocs.io 
